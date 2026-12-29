@@ -1,0 +1,1794 @@
+{
+ "id": "tr-b2-ep14",
+ "kind": "podcast",
+ "level": "B2",
+ "order": 14,
+ "titleEn": "Yanlış Sipariş",
+ "titleAr": "الطلب الخاطئ",
+ "productionStatus": "ready",
+ "voiceRevision": "tr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 895.02,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Elif",
+   "en": "Herkese merhaba ve «Türkçe Kolay»a tekrar hoş geldiniz. Türkçeyi adım adım öğreten podcast.",
+   "ar": "مرحباً بعودتكم إلى «توركجه كولاي»، البودكاست الذي يعلّمكم التركية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.24
+  },
+  {
+   "n": 2,
+   "speaker": "Elif",
+   "en": "Bu, dördüncü seviye, on dördüncü bölüm.",
+   "ar": "هذا هو المستوى المتوسط الثاني، الحلقة الرابعة عشرة.",
+   "start": 7.59,
+   "end": 11.31
+  },
+  {
+   "n": 3,
+   "speaker": "Elif",
+   "en": "Bu bölümde Kerem para kaybettiren bir hata yapıyor. Üç bin dört yüz lira.",
+   "ar": "في هذه الحلقة يرتكب كريم خطأً يكلف مالاً. ثلاثة آلاف وأربعمئة ليرة.",
+   "start": 11.66,
+   "end": 17.7
+  },
+  {
+   "n": 4,
+   "speaker": "Elif",
+   "en": "Ve aynı gün söylüyor. Ertesi gün değil. Aynı gün.",
+   "ar": "ويقولها في اليوم نفسه. لا في اليوم التالي. في اليوم نفسه.",
+   "start": 18.05,
+   "end": 22.45
+  },
+  {
+   "n": 5,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlıyoruz.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 22.8,
+   "end": 25.24
+  },
+  {
+   "n": 6,
+   "speaker": "Elif",
+   "en": "Önce konuşmayı dinleyin, sonra bir daha dinleyin ve yüksek sesle tekrar edin.",
+   "ar": "استمعوا إلى المحادثة أولاً، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 25.59,
+   "end": 32.23
+  },
+  {
+   "n": 7,
+   "speaker": "Elif",
+   "en": "Hikâye üç bölümden oluşuyor. Her bölümden sonra önemli cümleleri tekrar ediyorum.",
+   "ar": "تتكوّن القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 32.58,
+   "end": 39.54
+  },
+  {
+   "n": 8,
+   "speaker": "Elif",
+   "en": "Sonunda on cümle tekrar ediyoruz ve siz yüksek sesle cevap veriyorsunuz.",
+   "ar": "وفي النهاية نراجع عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 39.89,
+   "end": 45.25
+  },
+  {
+   "n": 9,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlayalım.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 46.25,
+   "end": 48.49
+  },
+  {
+   "n": 10,
+   "speaker": "Elif",
+   "en": "Birinci bölüm: hata.",
+   "ar": "الجزء الأولى: الخطأ.",
+   "start": 49.49,
+   "end": 51.97
+  },
+  {
+   "n": 11,
+   "speaker": "Elif",
+   "en": "Bugün çok sessizsin.",
+   "ar": "أنت صامت جداً اليوم.",
+   "start": 52.32,
+   "end": 54.56
+  },
+  {
+   "n": 12,
+   "speaker": "Kerem",
+   "en": "Bir şey yaptım.",
+   "ar": "فعلت شيئاً.",
+   "start": 54.91,
+   "end": 56.39
+  },
+  {
+   "n": 13,
+   "speaker": "Elif",
+   "en": "Ne?",
+   "ar": "ماذا؟",
+   "start": 56.74,
+   "end": 57.66
+  },
+  {
+   "n": 14,
+   "speaker": "Kerem",
+   "en": "Kâğıt siparişi verdim. Bölüm için.",
+   "ar": "طلبت ورقاً. للقسم.",
+   "start": 58.01,
+   "end": 60.77
+  },
+  {
+   "n": 15,
+   "speaker": "Elif",
+   "en": "Ee?",
+   "ar": "وإذن؟",
+   "start": 61.12,
+   "end": 62.04
+  },
+  {
+   "n": 16,
+   "speaker": "Kerem",
+   "en": "İki yüz paket. Yirmi yerine.",
+   "ar": "مئتي رزمة. بدل عشرين.",
+   "start": 62.39,
+   "end": 65.11
+  },
+  {
+   "n": 17,
+   "speaker": "Elif",
+   "en": "İki yüz mü?",
+   "ar": "مئتان؟",
+   "start": 65.46,
+   "end": 66.82
+  },
+  {
+   "n": 18,
+   "speaker": "Kerem",
+   "en": "Bir sıfır fazla. Akşam fark ettim.",
+   "ar": "صفر زائد. لاحظت ذلك مساءً.",
+   "start": 67.17,
+   "end": 70.01
+  },
+  {
+   "n": 19,
+   "speaker": "Elif",
+   "en": "Ne kadar tutuyor?",
+   "ar": "كم تبلغ الكلفة؟",
+   "start": 70.36,
+   "end": 72.08
+  },
+  {
+   "n": 20,
+   "speaker": "Kerem",
+   "en": "Üç bin dört yüz lira.",
+   "ar": "ثلاثة آلاف وأربعمئة ليرة.",
+   "start": 72.43,
+   "end": 74.71
+  },
+  {
+   "n": 21,
+   "speaker": "Elif",
+   "en": "Bu çok para.",
+   "ar": "هذا مال كثير.",
+   "start": 75.06,
+   "end": 76.66
+  },
+  {
+   "n": 22,
+   "speaker": "Kerem",
+   "en": "Bu benim yarım maaşımdan fazla.",
+   "ar": "هذا أكثر من نصف راتبي.",
+   "start": 77.01,
+   "end": 80.45
+  },
+  {
+   "n": 23,
+   "speaker": "Elif",
+   "en": "İade edilebiliyor mu?",
+   "ar": "هل يمكن إرجاعه؟",
+   "start": 80.8,
+   "end": 82.88
+  },
+  {
+   "n": 24,
+   "speaker": "Kerem",
+   "en": "Hayır. Özel sipariş. Sözleşmede yazıyor.",
+   "ar": "لا. طلب خاص. مكتوب في العقد.",
+   "start": 83.23,
+   "end": 87.11
+  },
+  {
+   "n": 25,
+   "speaker": "Elif",
+   "en": "Biriyle konuştun mu?",
+   "ar": "هل تحدثت مع أحد؟",
+   "start": 87.46,
+   "end": 89.18
+  },
+  {
+   "n": 26,
+   "speaker": "Kerem",
+   "en": "Kimseyle. Bütün gece düşündüm.",
+   "ar": "مع أحد. فكرت طوال الليل.",
+   "start": 89.53,
+   "end": 92.25
+  },
+  {
+   "n": 27,
+   "speaker": "Elif",
+   "en": "Ne düşündün?",
+   "ar": "بماذا فكرت؟",
+   "start": 92.6,
+   "end": 93.92
+  },
+  {
+   "n": 28,
+   "speaker": "Kerem",
+   "en": "Sayıyı iki kez okumalıydım.",
+   "ar": "كان عليّ أن أقرأ الرقم مرتين.",
+   "start": 94.27,
+   "end": 96.63
+  },
+  {
+   "n": 29,
+   "speaker": "Elif",
+   "en": "Başka?",
+   "ar": "وماذا أيضاً؟",
+   "start": 96.98,
+   "end": 98.1
+  },
+  {
+   "n": 30,
+   "speaker": "Kerem",
+   "en": "Birine sormalıydım.",
+   "ar": "كان عليّ أن أسأل أحداً.",
+   "start": 98.45,
+   "end": 100.21
+  },
+  {
+   "n": 31,
+   "speaker": "Elif",
+   "en": "Başka?",
+   "ar": "وماذا أيضاً؟",
+   "start": 100.56,
+   "end": 101.64
+  },
+  {
+   "n": 32,
+   "speaker": "Kerem",
+   "en": "Bu kadar hızlı tıklamamalıydım.",
+   "ar": "ما كان عليّ أن أنقر بهذه السرعة.",
+   "start": 101.99,
+   "end": 104.43
+  },
+  {
+   "n": 33,
+   "speaker": "Elif",
+   "en": "«-malıydım» ile başlayan üç cümle buldun.",
+   "ar": "وجدت ثلاث جمل تبدأ بـ«كان عليّ».",
+   "start": 104.78,
+   "end": 108.42
+  },
+  {
+   "n": 34,
+   "speaker": "Kerem",
+   "en": "Daha da var.",
+   "ar": "وهناك المزيد.",
+   "start": 108.77,
+   "end": 110.17
+  },
+  {
+   "n": 35,
+   "speaker": "Elif",
+   "en": "Biliyorum. Ama bunlar işe yaramıyor.",
+   "ar": "أعرف. لكنها لا تنفع.",
+   "start": 110.52,
+   "end": 113.72
+  },
+  {
+   "n": 36,
+   "speaker": "Kerem",
+   "en": "Ne yarar?",
+   "ar": "وما الذي يفيد؟",
+   "start": 114.07,
+   "end": 115.27
+  },
+  {
+   "n": 37,
+   "speaker": "Elif",
+   "en": "Söylemek. Bugün.",
+   "ar": "أن تقول. اليوم.",
+   "start": 115.62,
+   "end": 118.22
+  },
+  {
+   "n": 38,
+   "speaker": "Kerem",
+   "en": "Bugün mü?",
+   "ar": "اليوم؟",
+   "start": 118.57,
+   "end": 119.77
+  },
+  {
+   "n": 39,
+   "speaker": "Elif",
+   "en": "Beklersen büyür. Her gün biraz.",
+   "ar": "إن انتظرت سيكبر. قليلاً كل يوم.",
+   "start": 120.12,
+   "end": 123.76
+  },
+  {
+   "n": 40,
+   "speaker": "Kerem",
+   "en": "Ya beni kapı dışarı ederse?",
+   "ar": "وإن أخرجني من الباب؟",
+   "start": 124.11,
+   "end": 126.27
+  },
+  {
+   "n": 41,
+   "speaker": "Elif",
+   "en": "Seni kapı dışarı etmez. Kadrolu sözleşmen var.",
+   "ar": "لن يطردك. عندك عقد دائم.",
+   "start": 126.62,
+   "end": 131.54
+  },
+  {
+   "n": 42,
+   "speaker": "Kerem",
+   "en": "Kadrolu sözleşme de feshedilebilir.",
+   "ar": "العقد الدائم يمكن إنهاؤه أيضاً.",
+   "start": 131.89,
+   "end": 134.65
+  },
+  {
+   "n": 43,
+   "speaker": "Elif",
+   "en": "Bir sipariş yüzünden değil.",
+   "ar": "ليس بسبب طلب واحد.",
+   "start": 135.0,
+   "end": 137.48
+  },
+  {
+   "n": 44,
+   "speaker": "Kerem",
+   "en": "Üç bin dört yüz lira yüzünden mi?",
+   "ar": "بسبب ثلاثة آلاف وأربعمئة ليرة؟",
+   "start": 137.83,
+   "end": 140.19
+  },
+  {
+   "n": 45,
+   "speaker": "Elif",
+   "en": "Hayır. Söylenen bir sayı yüzünden.",
+   "ar": "لا. بسبب رقم يُبلَّغ عنه.",
+   "start": 140.54,
+   "end": 143.38
+  },
+  {
+   "n": 46,
+   "speaker": "Kerem",
+   "en": "Yüzünü görmekten korkuyorum.",
+   "ar": "أخاف أن أرى وجهه.",
+   "start": 143.73,
+   "end": 146.17
+  },
+  {
+   "n": 47,
+   "speaker": "Elif",
+   "en": "Biliyorum. Yüz bir dakika sürer. Sessizlik aylar sürer.",
+   "ar": "أعرف. الوجه يدوم دقيقة. والصمت يدوم شهوراً.",
+   "start": 146.52,
+   "end": 152.08
+  },
+  {
+   "n": 48,
+   "speaker": "Elif",
+   "en": "Birinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الأولى.",
+   "start": 153.08,
+   "end": 155.76
+  },
+  {
+   "n": 49,
+   "speaker": "Elif",
+   "en": "Kerem yirmi yerine iki yüz paket kâğıt siparişi verdi.",
+   "ar": "طلب كريم مئتي رزمة ورق بدل عشرين.",
+   "start": 156.11,
+   "end": 160.91
+  },
+  {
+   "n": 50,
+   "speaker": "Elif",
+   "en": "Bir daha: Kerem yirmi yerine iki yüz paket kâğıt siparişi verdi.",
+   "ar": "مرة أخرى: طلب كريم مئتي رزمة ورق بدل عشرين.",
+   "start": 161.26,
+   "end": 167.98
+  },
+  {
+   "n": 51,
+   "speaker": "Elif",
+   "en": "Bir sıfır fazla; kâğıt üç bin dört yüz lira tutuyor.",
+   "ar": "صفر زائد؛ والورق بكلفة ثلاثة آلاف وأربعمئة ليرة.",
+   "start": 168.33,
+   "end": 172.57
+  },
+  {
+   "n": 52,
+   "speaker": "Elif",
+   "en": "Bir daha: Bir sıfır fazla; kâğıt üç bin dört yüz lira tutuyor.",
+   "ar": "مرة أخرى: صفر زائد؛ والورق بكلفة ثلاثة آلاف وأربعمئة ليرة.",
+   "start": 172.92,
+   "end": 178.48
+  },
+  {
+   "n": 53,
+   "speaker": "Elif",
+   "en": "Sipariş özel olduğu için iade edilemiyor.",
+   "ar": "لا يمكن الإرجاع لأن الطلب خاص.",
+   "start": 178.83,
+   "end": 182.35
+  },
+  {
+   "n": 54,
+   "speaker": "Elif",
+   "en": "Bir daha: Sipariş özel olduğu için iade edilemiyor.",
+   "ar": "مرة أخرى: لا يمكن الإرجاع لأن الطلب خاص.",
+   "start": 182.7,
+   "end": 187.66
+  },
+  {
+   "n": 55,
+   "speaker": "Elif",
+   "en": "Kerem bütün gece düşündü ve üç «-malıydım» cümlesi buldu.",
+   "ar": "فكر كريم طوال الليل ووجد ثلاث جمل بصيغة «كان عليّ».",
+   "start": 188.01,
+   "end": 193.61
+  },
+  {
+   "n": 56,
+   "speaker": "Elif",
+   "en": "Bir daha: Kerem bütün gece düşündü ve üç «-malıydım» cümlesi buldu.",
+   "ar": "مرة أخرى: فكر كريم طوال الليل ووجد ثلاث جمل بصيغة «كان عليّ».",
+   "start": 193.96,
+   "end": 200.88
+  },
+  {
+   "n": 57,
+   "speaker": "Elif",
+   "en": "Elif: «yüz bir dakika sürer, sessizlik aylar sürer».",
+   "ar": "إليف: «الوجه يدوم دقيقة، والصمت يدوم شهوراً».",
+   "start": 201.23,
+   "end": 206.23
+  },
+  {
+   "n": 58,
+   "speaker": "Elif",
+   "en": "Bir daha: Elif: «yüz bir dakika sürer, sessizlik aylar sürer».",
+   "ar": "مرة أخرى: إليف: «الوجه يدوم دقيقة، والصمت يدوم شهوراً».",
+   "start": 206.58,
+   "end": 213.58
+  },
+  {
+   "n": 59,
+   "speaker": "Elif",
+   "en": "Söylemesi gereken gün: bugün.",
+   "ar": "اليوم الذي يجب أن يقول فيه: اليوم.",
+   "start": 213.93,
+   "end": 216.77
+  },
+  {
+   "n": 60,
+   "speaker": "Elif",
+   "en": "Bir daha: Söylemesi gereken gün: bugün.",
+   "ar": "مرة أخرى: اليوم الذي يجب أن يقول فيه: اليوم.",
+   "start": 217.12,
+   "end": 221.16
+  },
+  {
+   "n": 61,
+   "speaker": "Elif",
+   "en": "Ikinci bölüm: gece.",
+   "ar": "الجزء الثانية: الليل.",
+   "start": 222.16,
+   "end": 224.44
+  },
+  {
+   "n": 62,
+   "speaker": "Elif",
+   "en": "Uyudun mu?",
+   "ar": "هل نمت؟",
+   "start": 224.79,
+   "end": 226.07
+  },
+  {
+   "n": 63,
+   "speaker": "Kerem",
+   "en": "İki saat. Sonra uyandım.",
+   "ar": "ساعتين. ثم استيقظت.",
+   "start": 226.42,
+   "end": 229.06
+  },
+  {
+   "n": 64,
+   "speaker": "Elif",
+   "en": "Neyi düşündün?",
+   "ar": "بماذا فكرت؟",
+   "start": 229.41,
+   "end": 230.81
+  },
+  {
+   "n": 65,
+   "speaker": "Kerem",
+   "en": "Parayı. Ve kâğıdı. İki yüz paket.",
+   "ar": "بالمال. وبالورق. مئتي رزمة.",
+   "start": 231.16,
+   "end": 235.04
+  },
+  {
+   "n": 66,
+   "speaker": "Elif",
+   "en": "Nereye konacak?",
+   "ar": "وأين ستوضع؟",
+   "start": 235.39,
+   "end": 237.07
+  },
+  {
+   "n": 67,
+   "speaker": "Kerem",
+   "en": "Depoya. Şimdi dolu. Hem de tam dolu.",
+   "ar": "في المخزن. إنه ممتلئ الآن. ممتلئ تماماً.",
+   "start": 237.42,
+   "end": 241.06
+  },
+  {
+   "n": 68,
+   "speaker": "Elif",
+   "en": "Bölüm yılda ne kadar kâğıt kullanıyor?",
+   "ar": "كم ورقاً يستخدم القسم في السنة؟",
+   "start": 241.41,
+   "end": 244.45
+  },
+  {
+   "n": 69,
+   "speaker": "Kerem",
+   "en": "Yirmi paket. Belki yirmi beş.",
+   "ar": "عشرين رزمة. ربما خمساً وعشرين.",
+   "start": 244.8,
+   "end": 247.84
+  },
+  {
+   "n": 70,
+   "speaker": "Elif",
+   "en": "O zaman sekiz yıllık kâğıdınız var.",
+   "ar": "إذن عندكم ورق لثماني سنوات.",
+   "start": 248.19,
+   "end": 251.03
+  },
+  {
+   "n": 71,
+   "speaker": "Kerem",
+   "en": "Sekiz yıl.",
+   "ar": "ثماني سنوات.",
+   "start": 251.38,
+   "end": 252.82
+  },
+  {
+   "n": 72,
+   "speaker": "Elif",
+   "en": "Bu sadece bir hata değil. Bu bir ömürlük iaşe.",
+   "ar": "هذا ليس خطأً فقط. هذا مؤونة عمر.",
+   "start": 253.17,
+   "end": 257.49
+  },
+  {
+   "n": 73,
+   "speaker": "Kerem",
+   "en": "Komik değil.",
+   "ar": "هذا ليس مضحكاً.",
+   "start": 257.84,
+   "end": 259.16
+  },
+  {
+   "n": 74,
+   "speaker": "Elif",
+   "en": "Biraz komik.",
+   "ar": "مضحك قليلاً.",
+   "start": 259.51,
+   "end": 260.99
+  },
+  {
+   "n": 75,
+   "speaker": "Kerem",
+   "en": "Dün gece ağladım.",
+   "ar": "بكيت ليلة أمس.",
+   "start": 261.34,
+   "end": 263.06
+  },
+  {
+   "n": 76,
+   "speaker": "Elif",
+   "en": "Para yüzünden mi?",
+   "ar": "بسبب المال؟",
+   "start": 263.41,
+   "end": 265.09
+  },
+  {
+   "n": 77,
+   "speaker": "Kerem",
+   "en": "Annem yüzünden.",
+   "ar": "بسبب أمي.",
+   "start": 265.44,
+   "end": 266.8
+  },
+  {
+   "n": 78,
+   "speaker": "Elif",
+   "en": "Ne?",
+   "ar": "ماذا؟",
+   "start": 267.15,
+   "end": 268.19
+  },
+  {
+   "n": 79,
+   "speaker": "Kerem",
+   "en": "Hep şöyle derdi: «Hata yapan aptal değildir. Hatayı saklayan aptaldır.»",
+   "ar": "كانت تقول دائماً: «من يخطئ ليس أحمق. الأحمق من يخفي خطأه».",
+   "start": 268.54,
+   "end": 274.5
+  },
+  {
+   "n": 80,
+   "speaker": "Elif",
+   "en": "Annen akıllı.",
+   "ar": "أمك حكيمة.",
+   "start": 274.85,
+   "end": 276.69
+  },
+  {
+   "n": 81,
+   "speaker": "Kerem",
+   "en": "Annem seksen yaşında ve bunu telefonda hiçbir şey değilmiş gibi söylüyor.",
+   "ar": "أمي في الثمانين وتقول هذا في الهاتف كأنه لا شيء.",
+   "start": 277.04,
+   "end": 282.6
+  },
+  {
+   "n": 82,
+   "speaker": "Elif",
+   "en": "Sen?",
+   "ar": "وأنت؟",
+   "start": 282.95,
+   "end": 284.11
+  },
+  {
+   "n": 83,
+   "speaker": "Kerem",
+   "en": "Bu sabah onu aradım. Altıda.",
+   "ar": "اتصلت بها هذا الصباح. في السادسة.",
+   "start": 284.46,
+   "end": 287.42
+  },
+  {
+   "n": 84,
+   "speaker": "Elif",
+   "en": "Altıda mı?",
+   "ar": "في السادسة؟",
+   "start": 287.77,
+   "end": 289.01
+  },
+  {
+   "n": 85,
+   "speaker": "Kerem",
+   "en": "Uyanıktı. O hep uyanıktır.",
+   "ar": "كانت مستيقظة. هي دائماً مستيقظة.",
+   "start": 289.36,
+   "end": 292.2
+  },
+  {
+   "n": 86,
+   "speaker": "Elif",
+   "en": "Ee?",
+   "ar": "وإذن؟",
+   "start": 292.55,
+   "end": 293.75
+  },
+  {
+   "n": 87,
+   "speaker": "Kerem",
+   "en": "«O fark etmeden git. Ve bir kâğıt götür» dedi.",
+   "ar": "قالت: «اذهب قبل أن يلاحظ. وخذ ورقة معك».",
+   "start": 294.1,
+   "end": 298.14
+  },
+  {
+   "n": 88,
+   "speaker": "Elif",
+   "en": "Kâğıt ne için?",
+   "ar": "الورقة لماذا؟",
+   "start": 298.49,
+   "end": 299.93
+  },
+  {
+   "n": 89,
+   "speaker": "Kerem",
+   "en": "Sayılar için. Ne kadar tutuyor. Ve ne yapabiliriz.",
+   "ar": "للأرقام. كم تبلغ الكلفة. وما يمكننا فعله.",
+   "start": 300.28,
+   "end": 305.04
+  },
+  {
+   "n": 90,
+   "speaker": "Elif",
+   "en": "Kâğıt yanında mı?",
+   "ar": "هل الورقة معك؟",
+   "start": 305.39,
+   "end": 306.99
+  },
+  {
+   "n": 91,
+   "speaker": "Kerem",
+   "en": "Üç kez yeniden yazdım.",
+   "ar": "أعدت كتابتها ثلاث مرات.",
+   "start": 307.34,
+   "end": 309.66
+  },
+  {
+   "n": 92,
+   "speaker": "Elif",
+   "en": "Üzerinde ne yazıyor?",
+   "ar": "ماذا عليها؟",
+   "start": 310.01,
+   "end": 311.85
+  },
+  {
+   "n": 93,
+   "speaker": "Kerem",
+   "en": "Birincisi: hata. İkincisi: neyi yanlış yaptım. Üçüncüsü: ne öneriyorum.",
+   "ar": "أولاً: الخطأ. ثانياً: ما أخطأت فيه. ثالثاً: ما أقترحه.",
+   "start": 312.2,
+   "end": 319.16
+  },
+  {
+   "n": 94,
+   "speaker": "Elif",
+   "en": "Ne öneriyorsun?",
+   "ar": "وماذا تقترح؟",
+   "start": 319.51,
+   "end": 321.11
+  },
+  {
+   "n": 95,
+   "speaker": "Kerem",
+   "en": "Firmayı ararız. Belki yarısını iptal edebiliriz.",
+   "ar": "نتصل بالشركة. ربما نستطيع إلغاء النصف.",
+   "start": 321.46,
+   "end": 324.86
+  },
+  {
+   "n": 96,
+   "speaker": "Elif",
+   "en": "Ya olmazsa?",
+   "ar": "وإن لم يكن؟",
+   "start": 325.21,
+   "end": 326.85
+  },
+  {
+   "n": 97,
+   "speaker": "Kerem",
+   "en": "O zaman kalanını ben öderim. Taksitle.",
+   "ar": "حينها أدفع الباقي أنا. بالتقسيط.",
+   "start": 327.2,
+   "end": 330.4
+  },
+  {
+   "n": 98,
+   "speaker": "Elif",
+   "en": "Bunu öder miydin?",
+   "ar": "هل كنت ستدفع ذلك؟",
+   "start": 330.75,
+   "end": 332.59
+  },
+  {
+   "n": 99,
+   "speaker": "Kerem",
+   "en": "Siparişi ben verdim.",
+   "ar": "أنا من طلب.",
+   "start": 332.94,
+   "end": 334.86
+  },
+  {
+   "n": 100,
+   "speaker": "Elif",
+   "en": "Bu onu etkiler.",
+   "ar": "هذا سيؤثر فيه.",
+   "start": 335.21,
+   "end": 337.05
+  },
+  {
+   "n": 101,
+   "speaker": "Kerem",
+   "en": "Onu etkilemek istemiyorum. Uyuyabilmek istiyorum.",
+   "ar": "لا أريد أن أؤثر فيه. أريد أن أستطيع النوم.",
+   "start": 337.4,
+   "end": 341.04
+  },
+  {
+   "n": 102,
+   "speaker": "Elif",
+   "en": "Ikinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثانية.",
+   "start": 342.04,
+   "end": 344.88
+  },
+  {
+   "n": 103,
+   "speaker": "Elif",
+   "en": "Kerem iki saat uyudu; gerisini düşünerek geçirdi.",
+   "ar": "نام كريم ساعتين؛ وأمضى الباقي يفكر.",
+   "start": 345.23,
+   "end": 349.87
+  },
+  {
+   "n": 104,
+   "speaker": "Elif",
+   "en": "Bir daha: Kerem iki saat uyudu; gerisini düşünerek geçirdi.",
+   "ar": "مرة أخرى: نام كريم ساعتين؛ وأمضى الباقي يفكر.",
+   "start": 350.22,
+   "end": 356.42
+  },
+  {
+   "n": 105,
+   "speaker": "Elif",
+   "en": "Depoda sekiz yıllık kâğıt var.",
+   "ar": "في المخزن ورق لثماني سنوات.",
+   "start": 356.77,
+   "end": 359.37
+  },
+  {
+   "n": 106,
+   "speaker": "Elif",
+   "en": "Bir daha: Depoda sekiz yıllık kâğıt var.",
+   "ar": "مرة أخرى: في المخزن ورق لثماني سنوات.",
+   "start": 359.72,
+   "end": 364.28
+  },
+  {
+   "n": 107,
+   "speaker": "Elif",
+   "en": "Annesi «hatayı saklayan aptaldır» derdi.",
+   "ar": "كانت أمه تقول: «من يخفي الخطأ هو الأحمق».",
+   "start": 364.63,
+   "end": 368.51
+  },
+  {
+   "n": 108,
+   "speaker": "Elif",
+   "en": "Bir daha: Annesi «hatayı saklayan aptaldır» derdi.",
+   "ar": "مرة أخرى: كانت أمه تقول: «من يخفي الخطأ هو الأحمق».",
+   "start": 368.86,
+   "end": 374.1
+  },
+  {
+   "n": 109,
+   "speaker": "Elif",
+   "en": "Sabah altıda annesini aradı; annesi bir kâğıt götürmesini söyledi.",
+   "ar": "اتصل بأمه في السادسة صباحاً؛ فقالت له أن يأخذ ورقة.",
+   "start": 374.45,
+   "end": 380.21
+  },
+  {
+   "n": 110,
+   "speaker": "Elif",
+   "en": "Bir daha: Sabah altıda annesini aradı; annesi bir kâğıt götürmesini söyledi.",
+   "ar": "مرة أخرى: اتصل بأمه في السادسة صباحاً؛ فقالت له أن يأخذ ورقة.",
+   "start": 380.56,
+   "end": 388.28
+  },
+  {
+   "n": 111,
+   "speaker": "Elif",
+   "en": "Kâğıtta üç madde var: hata, neyi yanlış yaptı, öneri.",
+   "ar": "على الورقة ثلاثة بنود: الخطأ، وما أخطأ فيه، والاقتراح.",
+   "start": 388.63,
+   "end": 394.91
+  },
+  {
+   "n": 112,
+   "speaker": "Elif",
+   "en": "Bir daha: Kâğıtta üç madde var: hata, neyi yanlış yaptı, öneri.",
+   "ar": "مرة أخرى: على الورقة ثلاثة بنود: الخطأ، وما أخطأ فيه، والاقتراح.",
+   "start": 395.26,
+   "end": 402.18
+  },
+  {
+   "n": 113,
+   "speaker": "Elif",
+   "en": "Önerisi: yarısını iptal etmek, kalanını taksitle ödemek.",
+   "ar": "اقتراحه: إلغاء النصف، ودفع الباقي بالتقسيط.",
+   "start": 402.53,
+   "end": 407.37
+  },
+  {
+   "n": 114,
+   "speaker": "Elif",
+   "en": "Bir daha: Önerisi: yarısını iptal etmek, kalanını taksitle ödemek.",
+   "ar": "مرة أخرى: اقتراحه: إلغاء النصف، ودفع الباقي بالتقسيط.",
+   "start": 407.72,
+   "end": 414.4
+  },
+  {
+   "n": 115,
+   "speaker": "Elif",
+   "en": "Üçüncü bölüm: sabah.",
+   "ar": "الجزء الثالثة: الصباح.",
+   "start": 415.4,
+   "end": 417.52
+  },
+  {
+   "n": 116,
+   "speaker": "Elif",
+   "en": "Ee? Söyledin mi?",
+   "ar": "وإذن؟ هل قلتها؟",
+   "start": 417.87,
+   "end": 419.95
+  },
+  {
+   "n": 117,
+   "speaker": "Kerem",
+   "en": "Saat onda. İçeri girdim ve kapıyı kapattım.",
+   "ar": "في العاشرة. دخلت وأغلقت الباب.",
+   "start": 420.3,
+   "end": 424.42
+  },
+  {
+   "n": 118,
+   "speaker": "Elif",
+   "en": "Sonra?",
+   "ar": "ثم؟",
+   "start": 424.77,
+   "end": 425.97
+  },
+  {
+   "n": 119,
+   "speaker": "Kerem",
+   "en": "«Size bir şey söylemem gerekiyor. Bir hata yaptım» dedim.",
+   "ar": "قلت: «عليّ أن أقول لك شيئاً. لقد أخطأت».",
+   "start": 426.32,
+   "end": 431.2
+  },
+  {
+   "n": 120,
+   "speaker": "Elif",
+   "en": "O?",
+   "ar": "وهو؟",
+   "start": 431.55,
+   "end": 432.55
+  },
+  {
+   "n": 121,
+   "speaker": "Kerem",
+   "en": "Kalemi bıraktı. Bunu sadece önemli olduğunda yapar.",
+   "ar": "وضع القلم. لا يفعل ذلك إلا حين يكون الأمر مهماً.",
+   "start": 432.9,
+   "end": 437.66
+  },
+  {
+   "n": 122,
+   "speaker": "Elif",
+   "en": "Sen?",
+   "ar": "وأنت؟",
+   "start": 438.01,
+   "end": 439.09
+  },
+  {
+   "n": 123,
+   "speaker": "Kerem",
+   "en": "Siparişi anlattım. Sayıyı anlattım. Ve kâğıdı masaya koydum.",
+   "ar": "شرحت الطلب. وشرحت الرقم. ووضعت الورقة على الطاولة.",
+   "start": 439.44,
+   "end": 444.76
+  },
+  {
+   "n": 124,
+   "speaker": "Elif",
+   "en": "Ne dedi?",
+   "ar": "وماذا قال؟",
+   "start": 445.11,
+   "end": 446.23
+  },
+  {
+   "n": 125,
+   "speaker": "Kerem",
+   "en": "Uzun süre bir şey söylemedi. Kâğıdı okudu. İki kez.",
+   "ar": "لم يقل شيئاً وقتاً طويلاً. قرأ الورقة. مرتين.",
+   "start": 446.58,
+   "end": 450.94
+  },
+  {
+   "n": 126,
+   "speaker": "Elif",
+   "en": "Sonra?",
+   "ar": "ثم؟",
+   "start": 451.29,
+   "end": 452.33
+  },
+  {
+   "n": 127,
+   "speaker": "Kerem",
+   "en": "Sonra «üç bin dört yüz lira» dedi.",
+   "ar": "ثم قال: «ثلاثة آلاف وأربعمئة ليرة».",
+   "start": 452.68,
+   "end": 455.48
+  },
+  {
+   "n": 128,
+   "speaker": "Elif",
+   "en": "Sadece bu mu?",
+   "ar": "فقط هذا؟",
+   "start": 455.83,
+   "end": 457.19
+  },
+  {
+   "n": 129,
+   "speaker": "Kerem",
+   "en": "Sadece bu. Sonra: «Depoda kaç paket var?»",
+   "ar": "فقط هذا. ثم: «كم رزمة في المخزن؟».",
+   "start": 457.54,
+   "end": 461.82
+  },
+  {
+   "n": 130,
+   "speaker": "Elif",
+   "en": "Ee?",
+   "ar": "وإذن؟",
+   "start": 462.17,
+   "end": 463.13
+  },
+  {
+   "n": 131,
+   "speaker": "Kerem",
+   "en": "«Yirmi. Ve şimdi iki yüz yirmi» dedim.",
+   "ar": "قلت: «عشرون. والآن مئتان وعشرون».",
+   "start": 463.48,
+   "end": 467.52
+  },
+  {
+   "n": 132,
+   "speaker": "Elif",
+   "en": "Güldü mü?",
+   "ar": "هل ضحك؟",
+   "start": 467.87,
+   "end": 469.11
+  },
+  {
+   "n": 133,
+   "speaker": "Kerem",
+   "en": "Gözlerini kapattı. Üç saniye.",
+   "ar": "أغمض عينيه. ثلاث ثوان.",
+   "start": 469.46,
+   "end": 472.5
+  },
+  {
+   "n": 134,
+   "speaker": "Elif",
+   "en": "Sonra?",
+   "ar": "ثم؟",
+   "start": 472.85,
+   "end": 474.17
+  },
+  {
+   "n": 135,
+   "speaker": "Kerem",
+   "en": "Sonra «firmayı arayın. Hemen» dedi.",
+   "ar": "ثم قال: «اتصل بالشركة. فوراً».",
+   "start": 474.52,
+   "end": 477.68
+  },
+  {
+   "n": 136,
+   "speaker": "Elif",
+   "en": "Firma?",
+   "ar": "والشركة؟",
+   "start": 478.03,
+   "end": 479.15
+  },
+  {
+   "n": 137,
+   "speaker": "Kerem",
+   "en": "Yüz paketi iptal edebildik. Diğer yüz yolda.",
+   "ar": "أمكننا إلغاء مئة رزمة. والمئة الأخرى في الطريق.",
+   "start": 479.5,
+   "end": 483.38
+  },
+  {
+   "n": 138,
+   "speaker": "Elif",
+   "en": "Yani bin yedi yüz lira.",
+   "ar": "أي ألف وسبعمئة ليرة.",
+   "start": 483.73,
+   "end": 486.05
+  },
+  {
+   "n": 139,
+   "speaker": "Kerem",
+   "en": "Bin yedi yüz. Ve onu ben ödüyorum.",
+   "ar": "ألف وسبعمئة. وأنا أدفعها.",
+   "start": 486.4,
+   "end": 489.52
+  },
+  {
+   "n": 140,
+   "speaker": "Elif",
+   "en": "Amir?",
+   "ar": "والمشرف؟",
+   "start": 489.87,
+   "end": 490.95
+  },
+  {
+   "n": 141,
+   "speaker": "Kerem",
+   "en": "«Hayır. Yarısını bölüm öder. Yarısını sen» dedi.",
+   "ar": "قال: «لا. القسم يدفع النصف. وأنت النصف الآخر».",
+   "start": 491.3,
+   "end": 495.5
+  },
+  {
+   "n": 142,
+   "speaker": "Elif",
+   "en": "Neden?",
+   "ar": "لماذا؟",
+   "start": 495.85,
+   "end": 497.13
+  },
+  {
+   "n": 143,
+   "speaker": "Kerem",
+   "en": "Çünkü o da kontrol edebilirdi. «Okumadan imzaladım» dedi.",
+   "ar": "لأنه كان يمكنه أن يتحقق أيضاً. قال: «وقّعت دون أن أقرأ».",
+   "start": 497.48,
+   "end": 501.92
+  },
+  {
+   "n": 144,
+   "speaker": "Elif",
+   "en": "Bu iyi bir yönetici.",
+   "ar": "هذا مدير جيد.",
+   "start": 502.27,
+   "end": 504.59
+  },
+  {
+   "n": 145,
+   "speaker": "Kerem",
+   "en": "Bu adil bir yönetici.",
+   "ar": "هذا مدير عادل.",
+   "start": 504.94,
+   "end": 507.38
+  },
+  {
+   "n": 146,
+   "speaker": "Elif",
+   "en": "Sen?",
+   "ar": "وأنت؟",
+   "start": 507.73,
+   "end": 508.69
+  },
+  {
+   "n": 147,
+   "speaker": "Kerem",
+   "en": "Çıkarken titredim. Ama çıktım.",
+   "ar": "ارتجفت حين خرجت. لكنني خرجت.",
+   "start": 509.04,
+   "end": 511.92
+  },
+  {
+   "n": 148,
+   "speaker": "Elif",
+   "en": "Sonunda ne dedi?",
+   "ar": "وماذا قال في النهاية؟",
+   "start": 512.27,
+   "end": 514.07
+  },
+  {
+   "n": 149,
+   "speaker": "Kerem",
+   "en": "«Bugün söylemen iyi oldu» dedi.",
+   "ar": "قال: «جيد أنك قلتها اليوم».",
+   "start": 514.42,
+   "end": 516.98
+  },
+  {
+   "n": 150,
+   "speaker": "Elif",
+   "en": "İşte o cümle.",
+   "ar": "تلك هي الجملة.",
+   "start": 517.33,
+   "end": 519.13
+  },
+  {
+   "n": 151,
+   "speaker": "Kerem",
+   "en": "«Daha önce söylemeliydim» dedim.",
+   "ar": "قلت: «كان عليّ أن أقولها أبكر».",
+   "start": 519.48,
+   "end": 522.28
+  },
+  {
+   "n": 152,
+   "speaker": "Elif",
+   "en": "O?",
+   "ar": "وهو؟",
+   "start": 522.63,
+   "end": 523.55
+  },
+  {
+   "n": 153,
+   "speaker": "Kerem",
+   "en": "«Benden önce söylediniz. Bu yeterince erken» dedi.",
+   "ar": "قال: «قلتها قبلي. هذا مبكر بما يكفي».",
+   "start": 523.9,
+   "end": 527.78
+  },
+  {
+   "n": 154,
+   "speaker": "Elif",
+   "en": "Nasıl hissediyorsun?",
+   "ar": "كيف تشعر؟",
+   "start": 528.13,
+   "end": 530.13
+  },
+  {
+   "n": 155,
+   "speaker": "Kerem",
+   "en": "Hafif. Ve aptal. Ve biraz gururlu.",
+   "ar": "خفيفاً. وأحمق. وقليل من الفخر.",
+   "start": 530.48,
+   "end": 534.64
+  },
+  {
+   "n": 156,
+   "speaker": "Elif",
+   "en": "Cümleyi söyle.",
+   "ar": "قل الجملة.",
+   "start": 534.99,
+   "end": 536.63
+  },
+  {
+   "n": 157,
+   "speaker": "Kerem",
+   "en": "Hata büyüktü. Sussaydım daha büyük olurdu.",
+   "ar": "كان الخطأ كبيراً. ولو سكت لكان أكبر.",
+   "start": 536.98,
+   "end": 540.94
+  },
+  {
+   "n": 158,
+   "speaker": "Elif",
+   "en": "Bunu defterine yaz.",
+   "ar": "اكتبها في دفترك.",
+   "start": 541.29,
+   "end": 543.57
+  },
+  {
+   "n": 159,
+   "speaker": "Kerem",
+   "en": "Yazdım. Kâğıdın arkasına. Sayıların altına.",
+   "ar": "كتبتها. على ظهر الورقة. تحت الأرقام.",
+   "start": 543.92,
+   "end": 547.64
+  },
+  {
+   "n": 160,
+   "speaker": "Elif",
+   "en": "Üçüncü bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثالثة.",
+   "start": 548.64,
+   "end": 551.68
+  },
+  {
+   "n": 161,
+   "speaker": "Elif",
+   "en": "Saat onda kapıyı kapattı ve «bir hata yaptım» dedi.",
+   "ar": "في العاشرة أغلق الباب وقال: «لقد أخطأت».",
+   "start": 552.03,
+   "end": 557.35
+  },
+  {
+   "n": 162,
+   "speaker": "Elif",
+   "en": "Bir daha: Saat onda kapıyı kapattı ve «bir hata yaptım» dedi.",
+   "ar": "مرة أخرى: في العاشرة أغلق الباب وقال: «لقد أخطأت».",
+   "start": 557.7,
+   "end": 564.46
+  },
+  {
+   "n": 163,
+   "speaker": "Elif",
+   "en": "Amir kâğıdı iki kez okudu, sonra «firmayı arayın» dedi.",
+   "ar": "قرأ المشرف الورقة مرتين ثم قال: «اتصل بالشركة».",
+   "start": 564.81,
+   "end": 569.93
+  },
+  {
+   "n": 164,
+   "speaker": "Elif",
+   "en": "Bir daha: Amir kâğıdı iki kez okudu, sonra «firmayı arayın» dedi.",
+   "ar": "مرة أخرى: قرأ المشرف الورقة مرتين ثم قال: «اتصل بالشركة».",
+   "start": 570.28,
+   "end": 576.8
+  },
+  {
+   "n": 165,
+   "speaker": "Elif",
+   "en": "Yüz paket iptal edildi; kalan bin yedi yüz lira.",
+   "ar": "أُلغي مئة رزمة؛ والباقي ألف وسبعمئة ليرة.",
+   "start": 577.15,
+   "end": 581.23
+  },
+  {
+   "n": 166,
+   "speaker": "Elif",
+   "en": "Bir daha: Yüz paket iptal edildi; kalan bin yedi yüz lira.",
+   "ar": "مرة أخرى: أُلغي مئة رزمة؛ والباقي ألف وسبعمئة ليرة.",
+   "start": 581.58,
+   "end": 586.86
+  },
+  {
+   "n": 167,
+   "speaker": "Elif",
+   "en": "Amir yarısını bölümün ödemesini söyledi: «okumadan imzaladım».",
+   "ar": "قال المشرف إن القسم يدفع النصف: «وقّعت دون أن أقرأ».",
+   "start": 587.21,
+   "end": 591.97
+  },
+  {
+   "n": 168,
+   "speaker": "Elif",
+   "en": "Bir daha: Amir yarısını bölümün ödemesini söyledi: «okumadan imzaladım».",
+   "ar": "مرة أخرى: قال المشرف إن القسم يدفع النصف: «وقّعت دون أن أقرأ».",
+   "start": 592.32,
+   "end": 600.04
+  },
+  {
+   "n": 169,
+   "speaker": "Elif",
+   "en": "«Bugün söylemen iyi oldu.»",
+   "ar": "«جيد أنك قلتها اليوم».",
+   "start": 600.39,
+   "end": 603.03
+  },
+  {
+   "n": 170,
+   "speaker": "Elif",
+   "en": "Bir daha: «Bugün söylemen iyi oldu.»",
+   "ar": "مرة أخرى: «جيد أنك قلتها اليوم».",
+   "start": 603.38,
+   "end": 606.9
+  },
+  {
+   "n": 171,
+   "speaker": "Elif",
+   "en": "«Hata büyüktü. Sussaydım daha büyük olurdu.»",
+   "ar": "«كان الخطأ كبيراً. ولو سكت لكان أكبر».",
+   "start": 607.25,
+   "end": 611.09
+  },
+  {
+   "n": 172,
+   "speaker": "Elif",
+   "en": "Bir daha: «Hata büyüktü. Sussaydım daha büyük olurdu.»",
+   "ar": "مرة أخرى: «كان الخطأ كبيراً. ولو سكت لكان أكبر».",
+   "start": 611.44,
+   "end": 616.96
+  },
+  {
+   "n": 173,
+   "speaker": "Elif",
+   "en": "Yeni kelimeler.",
+   "ar": "كلمات جديدة.",
+   "start": 617.96,
+   "end": 619.84
+  },
+  {
+   "n": 174,
+   "speaker": "Elif",
+   "en": "sipariş: bir firmadan satın alınan şey.",
+   "ar": "الطلب: ما يُشترى من شركة.",
+   "start": 620.19,
+   "end": 624.15
+  },
+  {
+   "n": 175,
+   "speaker": "Elif",
+   "en": "iade etmek: aldığın şeyi geri vermek.",
+   "ar": "الإرجاع: أن تعيد ما أخذت.",
+   "start": 624.5,
+   "end": 628.34
+  },
+  {
+   "n": 176,
+   "speaker": "Elif",
+   "en": "iptal etmek: bir siparişi geçersiz kılmak.",
+   "ar": "الإلغاء: أن تُبطل طلباً.",
+   "start": 628.69,
+   "end": 633.09
+  },
+  {
+   "n": 177,
+   "speaker": "Elif",
+   "en": "taksit: büyük bir tutarın küçük bir parçası.",
+   "ar": "القسط: جزء صغير من مبلغ كبير.",
+   "start": 633.44,
+   "end": 637.68
+  },
+  {
+   "n": 178,
+   "speaker": "Elif",
+   "en": "bildirmek: kötü de olsa olanı söylemek.",
+   "ar": "الإبلاغ: أن تقول ما حدث ولو كان سيئاً.",
+   "start": 638.03,
+   "end": 641.91
+  },
+  {
+   "n": 179,
+   "speaker": "Elif",
+   "en": "saklamak: kimsenin görmeyeceği şekilde yapmak.",
+   "ar": "الإخفاء: أن تفعل شيئاً بحيث لا يراه أحد.",
+   "start": 642.26,
+   "end": 646.3
+  },
+  {
+   "n": 180,
+   "speaker": "Elif",
+   "en": "adil: herkes için eşit ve haklı.",
+   "ar": "العادل: المتساوي والمنصف للجميع.",
+   "start": 646.65,
+   "end": 651.05
+  },
+  {
+   "n": 181,
+   "speaker": "Elif",
+   "en": "imzalamak: bir kâğıdın altına adını yazmak.",
+   "ar": "التوقيع: أن تكتب اسمك أسفل ورقة.",
+   "start": 651.4,
+   "end": 655.64
+  },
+  {
+   "n": 182,
+   "speaker": "Elif",
+   "en": "Şimdi on cümle. Ben söylüyorum, siz tekrar edin.",
+   "ar": "الآن عشر جمل. أنا أقول، وأنتم تكرّرون.",
+   "start": 656.64,
+   "end": 660.72
+  },
+  {
+   "n": 183,
+   "speaker": "Elif",
+   "en": "Tekrar edin: İki yüz paket sipariş verdim.",
+   "ar": "كرّروا: طلبت مئتي رزمة.",
+   "start": 664.72,
+   "end": 668.8
+  },
+  {
+   "n": 184,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Bir sıfır fazla.",
+   "ar": "كرّروا: صفر زائد.",
+   "start": 672.8,
+   "end": 675.96
+  },
+  {
+   "n": 185,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Sayıyı iki kez okumalıydım.",
+   "ar": "كرّروا: كان عليّ أن أقرأ الرقم مرتين.",
+   "start": 679.96,
+   "end": 684.36
+  },
+  {
+   "n": 186,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Birine sormalıydım.",
+   "ar": "كرّروا: كان عليّ أن أسأل أحداً.",
+   "start": 688.36,
+   "end": 691.48
+  },
+  {
+   "n": 187,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Aynı gün söyledim.",
+   "ar": "كرّروا: قلتها في اليوم نفسه.",
+   "start": 695.48,
+   "end": 698.92
+  },
+  {
+   "n": 188,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Yüz paket iptal edilebildi.",
+   "ar": "كرّروا: أمكن إلغاء مئة رزمة.",
+   "start": 702.92,
+   "end": 706.92
+  },
+  {
+   "n": 189,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Yarısını bölüm ödüyor.",
+   "ar": "كرّروا: القسم يدفع النصف.",
+   "start": 710.92,
+   "end": 714.56
+  },
+  {
+   "n": 190,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Bugün söylemen iyi oldu.",
+   "ar": "كرّروا: جيد أنك قلتها اليوم.",
+   "start": 718.56,
+   "end": 722.52
+  },
+  {
+   "n": 191,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Hata büyüktü.",
+   "ar": "كرّروا: كان الخطأ كبيراً.",
+   "start": 726.52,
+   "end": 729.68
+  },
+  {
+   "n": 192,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Sussaydım daha büyük olurdu.",
+   "ar": "كرّروا: ولو سكت لكان أكبر.",
+   "start": 733.68,
+   "end": 737.68
+  },
+  {
+   "n": 193,
+   "speaker": "Elif",
+   "en": "Şimdi kısa sorular. Cevabı duyacaksınız.",
+   "ar": "الآن أسئلة قصيرة. وستسمعون الجواب.",
+   "start": 738.68,
+   "end": 742.52
+  },
+  {
+   "n": 194,
+   "speaker": "Elif",
+   "en": "Kerem ne sipariş etti?",
+   "ar": "ماذا طلب كريم؟",
+   "start": 742.87,
+   "end": 744.91
+  },
+  {
+   "n": 195,
+   "speaker": "Elif",
+   "en": "Cevap: iki yüz paket kâğıt, yirmi yerine.",
+   "ar": "الجواب: مئتي رزمة ورق بدل عشرين.",
+   "start": 745.26,
+   "end": 749.06
+  },
+  {
+   "n": 196,
+   "speaker": "Elif",
+   "en": "Ne kadar tutuyor?",
+   "ar": "كم تبلغ الكلفة؟",
+   "start": 749.41,
+   "end": 751.21
+  },
+  {
+   "n": 197,
+   "speaker": "Elif",
+   "en": "Cevap: üç bin dört yüz lira.",
+   "ar": "الجواب: ثلاثة آلاف وأربعمئة ليرة.",
+   "start": 751.56,
+   "end": 754.64
+  },
+  {
+   "n": 198,
+   "speaker": "Elif",
+   "en": "Ne zaman söyledi?",
+   "ar": "ومتى قالها؟",
+   "start": 754.99,
+   "end": 756.87
+  },
+  {
+   "n": 199,
+   "speaker": "Elif",
+   "en": "Cevap: aynı gün, saat onda.",
+   "ar": "الجواب: في اليوم نفسه، في العاشرة.",
+   "start": 757.22,
+   "end": 761.06
+  },
+  {
+   "n": 200,
+   "speaker": "Elif",
+   "en": "Kaç paket iptal edilebildi?",
+   "ar": "كم رزمة أُلغيت؟",
+   "start": 761.41,
+   "end": 763.73
+  },
+  {
+   "n": 201,
+   "speaker": "Elif",
+   "en": "Cevap: yüz paket.",
+   "ar": "الجواب: مئة رزمة.",
+   "start": 764.08,
+   "end": 766.28
+  },
+  {
+   "n": 202,
+   "speaker": "Elif",
+   "en": "Kalanı kim ödüyor?",
+   "ar": "ومن يدفع الباقي؟",
+   "start": 766.63,
+   "end": 768.27
+  },
+  {
+   "n": 203,
+   "speaker": "Elif",
+   "en": "Cevap: bölüm ve Kerem, yarı yarıya.",
+   "ar": "الجواب: القسم وكريم، نصفاً بنصف.",
+   "start": 768.62,
+   "end": 772.1
+  },
+  {
+   "n": 204,
+   "speaker": "Elif",
+   "en": "Şimdi alıştırma zamanı.",
+   "ar": "الآن وقت التمرين.",
+   "start": 773.1,
+   "end": 775.18
+  },
+  {
+   "n": 205,
+   "speaker": "Elif",
+   "en": "Birinci alıştırma: bildirmeniz gereken bir hatayı üç cümleyle yazın: hata, sebep, öneri. Şimdi sıra sizde.",
+   "ar": "التمرين الأول: اكتبوا في ثلاث جمل خطأً عليكم الإبلاغ عنه: الخطأ، والسبب، والاقتراح. الآن دوركم.",
+   "start": 781.18,
+   "end": 791.3
+  },
+  {
+   "n": 206,
+   "speaker": "Elif",
+   "en": "İkinci alıştırma: «-malıydım» ve «-abilirdim» ile üç cümle kurun. Şimdi sıra sizde.",
+   "ar": "التمرين الثاني: صوغوا ثلاث جمل بصيغتي «كان عليّ» و«كان يمكنني». الآن دوركم.",
+   "start": 797.3,
+   "end": 805.02
+  },
+  {
+   "n": 207,
+   "speaker": "Elif",
+   "en": "Üçüncü alıştırma: «sussaydım daha büyük olurdu» cümlesini kendi işinizden bir örnekle söyleyin. Şimdi sıra sizde.",
+   "ar": "التمرين الثالث: قولوا جملة «لو سكت لكان أكبر» بمثال من عملكم. الآن دوركم.",
+   "start": 811.02,
+   "end": 820.18
+  },
+  {
+   "n": 208,
+   "speaker": "Elif",
+   "en": "Dördüncü alıştırma: bir hatayı sakladığınız ve sonra söylediğiniz bir olayı anlatın. Şimdi sıra sizde.",
+   "ar": "التمرين الرابع: احكوا واقعة أخفيتم فيها خطأً ثم قلتموه. الآن دوركم.",
+   "start": 826.18,
+   "end": 835.06
+  },
+  {
+   "n": 209,
+   "speaker": "Elif",
+   "en": "Bugün «Yanlış Sipariş» hikâyesini dinlediniz.",
+   "ar": "استمعتم اليوم إلى قصة «الطلب الخاطئ».",
+   "start": 835.41,
+   "end": 839.49
+  },
+  {
+   "n": 210,
+   "speaker": "Elif",
+   "en": "Hata yapan aptal değildir; hatayı saklayan aptaldır.",
+   "ar": "من يخطئ ليس أحمق؛ الأحمق من يخفي خطأه.",
+   "start": 839.84,
+   "end": 844.52
+  },
+  {
+   "n": 211,
+   "speaker": "Elif",
+   "en": "Erken söylenen hata, yarısı ödenmiş hatadır.",
+   "ar": "الخطأ الذي يُقال مبكراً هو خطأ نصف مدفوع.",
+   "start": 844.87,
+   "end": 848.83
+  },
+  {
+   "n": 212,
+   "speaker": "Elif",
+   "en": "Gelecek bölümde Kerem aynı şirkette yeni bir işe başvuruyor ve son dakikaya kadar tereddüt ediyor.",
+   "ar": "في الحلقة القادمة يتقدم كريم لوظيفة جديدة في الشركة نفسها، ويتردد حتى اللحظة الأخيرة.",
+   "start": 849.18,
+   "end": 855.86
+  },
+  {
+   "n": 213,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»ı dinlediğiniz için teşekkür ederim, dördüncü seviye.",
+   "ar": "شكراً لاستماعكم إلى «توركجه كولاي»، المستوى المتوسط الثاني.",
+   "start": 856.21,
+   "end": 860.85
+  },
+  {
+   "n": 214,
+   "speaker": "Elif",
+   "en": "Bu podcast, günlük videolarınızla birlikte ilerliyor.",
+   "ar": "هذا البودكاست يسير مع فيديوهاتكم اليومية.",
+   "start": 861.2,
+   "end": 865.12
+  },
+  {
+   "n": 215,
+   "speaker": "Elif",
+   "en": "Her gün videonuzu izleyin, cümlelerinizi öğrenin ve yüksek sesle konuşun.",
+   "ar": "شاهدوا فيديوكل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 865.47,
+   "end": 871.71
+  },
+  {
+   "n": 216,
+   "speaker": "Elif",
+   "en": "Adım adım, gün gün Türkçe konuşacaksınız.",
+   "ar": "خطوة بخطوة، ويوماً بعد يوم، ستتحدثون التركية.",
+   "start": 872.06,
+   "end": 875.98
+  },
+  {
+   "n": 217,
+   "speaker": "Elif",
+   "en": "Alıştırmaya devam, gülümsemeye devam, yakında görüşürüz.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 876.33,
+   "end": 881.05
+  },
+  {
+   "n": 218,
+   "speaker": "Elif",
+   "en": "Son bir kez sloganımız: dinleyin, tekrarlayın, hatırlayın.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 881.4,
+   "end": 886.48
+  },
+  {
+   "n": 219,
+   "speaker": "Elif",
+   "en": "Dinleyin. Tekrarlayın. Hatırlayın.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 886.83,
+   "end": 890.99
+  },
+  {
+   "n": 220,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»da bir sonraki bölümde görüşürüz.",
+   "ar": "إلى الحلقة القادمة في «توركجه كولاي».",
+   "start": 891.34,
+   "end": 895.02
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b2/main/ep14/lines/",
+  "ext": "mp3",
+  "count": 220,
+  "ver": "b3f1c5ea",
+  "prefix": "tr-b2-ep14"
+ }
+}

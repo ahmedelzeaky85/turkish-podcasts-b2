@@ -1,0 +1,41 @@
+{
+ "id": "tr-b2-ep14",
+ "order": 14,
+ "level": "B2",
+ "language": "tr",
+ "titleEn": "Yanlış Sipariş",
+ "titleAr": "الطلب الخاطئ",
+ "durationSeconds": 895.02,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21148610,
+   "sha256": "3f2e3596224c6252e07ae4ed1b340ae6a3e7a2ab52c2cb3c4dfd849c2a0cad02"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14518209,
+   "sha256": "a0e9d966acc2eaac612161803a5147de5e828d78fabb86141fc8cc6785ea3db6"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11570176,
+   "sha256": "d451939ac8f6d3ac6672f090ef25261daa1e6e3bd262d903114261ad0b73302b"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 220,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b2/main/ep14/lines/",
+  "ext": "mp3",
+  "count": 220,
+  "ver": "b3f1c5ea",
+  "prefix": "tr-b2-ep14"
+ },
+ "arVtt": "ep14.ar.vtt",
+ "arVttBytes": 19671,
+ "arVttSha256": "81e4062e49104d87d237405235c86c4eaee2c5de0b78cf4818eca74b6334a70a",
+ "arabicLatinLines": []
+}
