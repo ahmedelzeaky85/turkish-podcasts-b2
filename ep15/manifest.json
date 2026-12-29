@@ -1,0 +1,41 @@
+{
+ "id": "tr-b2-ep15",
+ "order": 15,
+ "level": "B2",
+ "language": "tr",
+ "titleEn": "Başvuru",
+ "titleAr": "التقديم على الوظيفة",
+ "durationSeconds": 932.18,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22032893,
+   "sha256": "417796505d436019a018e0a7c7c23ff1600831fda84f1754cb2bc79245878bb6"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15150122,
+   "sha256": "49d038a28b1c6856f503c1f9a54ba5cfdb859fd5cc20c924974c99934c5e5f1e"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12111917,
+   "sha256": "166c7fdb0aa319d38aa96ff79ffb60f75c1602b31d11b537d5de24b169a202b4"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 224,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b2/main/ep15/lines/",
+  "ext": "mp3",
+  "count": 224,
+  "ver": "592e2f1d",
+  "prefix": "tr-b2-ep15"
+ },
+ "arVtt": "ep15.ar.vtt",
+ "arVttBytes": 21173,
+ "arVttSha256": "6289ccb4a327fe956c3c4e9fb03dc01e4ec1fcd3cb9bcea18530dafde25144cd",
+ "arabicLatinLines": []
+}
