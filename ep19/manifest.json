@@ -1,0 +1,41 @@
+{
+ "id": "tr-b2-ep19",
+ "order": 19,
+ "level": "B2",
+ "language": "tr",
+ "titleEn": "Yerine Gelen",
+ "titleAr": "الخَلَف",
+ "durationSeconds": 941.71,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22241114,
+   "sha256": "0b2a73dc0dd171207f9db7323ffe90855b69d7fc448774a6b16e0200d9459190"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15258846,
+   "sha256": "1a58fbf09070d3dd8abf27f91c1e70d9ff06ef904a16f49ba4c6e859186cc2a9"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12253632,
+   "sha256": "004dc4487fb249dea5dfaf301a2fa6e5f5ce18f02484c023377d1abb4419aa1b"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 219,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b2/main/ep19/lines/",
+  "ext": "mp3",
+  "count": 219,
+  "ver": "0b6dc5e6",
+  "prefix": "tr-b2-ep19"
+ },
+ "arVtt": "ep19.ar.vtt",
+ "arVttBytes": 20761,
+ "arVttSha256": "238520b05a084770bbad764453c9ba37ed6ef6baf9e39e573b42306d9b9d816c",
+ "arabicLatinLines": []
+}
