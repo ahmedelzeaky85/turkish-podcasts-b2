@@ -1,0 +1,41 @@
+{
+ "id": "tr-b2-ep12",
+ "order": 12,
+ "level": "B2",
+ "language": "tr",
+ "titleEn": "Tatil",
+ "titleAr": "العطلة",
+ "durationSeconds": 888.76,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 20584448,
+   "sha256": "d6a5eb2a8111dae217a028467cb32b575d4e14ee61470fc9d4d851576064cffe"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14202408,
+   "sha256": "9cd763d3181f7155a2c6445106bbab1e0dfec215ce45345b45712b240f039e24"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11446207,
+   "sha256": "80f24b460b0af71f15b9eb60da8fc0238dbe67a6bc65494c97192de28f5ab80c"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 214,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b2/main/ep12/lines/",
+  "ext": "mp3",
+  "count": 214,
+  "ver": "0cbae5e6",
+  "prefix": "tr-b2-ep12"
+ },
+ "arVtt": "ep12.ar.vtt",
+ "arVttBytes": 19830,
+ "arVttSha256": "e9acced3441abbb5b9ab7a41cc864762f7ab6f924bcddfc1f7a18f806bf8bd92",
+ "arabicLatinLines": []
+}
