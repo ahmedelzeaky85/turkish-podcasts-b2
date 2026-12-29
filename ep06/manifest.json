@@ -1,0 +1,41 @@
+{
+ "id": "tr-b2-ep06",
+ "order": 6,
+ "level": "B2",
+ "language": "tr",
+ "titleEn": "Proje",
+ "titleAr": "المشروع",
+ "durationSeconds": 1027.28,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24554136,
+   "sha256": "2673caac419b43964fadef72723985e5ff6d3406e508abbe2aa243f929d125ca"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 16858019,
+   "sha256": "4c3dced1bf1c8ca4959056fd4371f4e41f74c78c2eda894812bf62cec21adf3a"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 13526420,
+   "sha256": "55e47f1a428bb4a69a5f1b2059308044882028f754e2c300e4a073b008a20f35"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 238,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b2/main/ep06/lines/",
+  "ext": "mp3",
+  "count": 238,
+  "ver": "71588bc8",
+  "prefix": "tr-b2-ep06"
+ },
+ "arVtt": "ep06.ar.vtt",
+ "arVttBytes": 23100,
+ "arVttSha256": "d3085db1619008484f081e473c5ac1c1066c09419765640c16e4a465eec01517",
+ "arabicLatinLines": []
+}
