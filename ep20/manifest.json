@@ -1,0 +1,41 @@
+{
+ "id": "tr-b2-ep20",
+ "order": 20,
+ "level": "B2",
+ "language": "tr",
+ "titleEn": "Dört Kâğıt",
+ "titleAr": "أربع أوراق",
+ "durationSeconds": 926.05,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21848596,
+   "sha256": "ea6b269e492ab91955cb6a756fd3f4d5f6a21dfffa61f2080e6dde7cf57c8874"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15025029,
+   "sha256": "5e98463770c51c918289443a94502dc15f2c8c6c898abc532428b391380c936f"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12069094,
+   "sha256": "e4e03e0752d63e78c403c0f47b673d476070e09b95278326e187f312051db8c1"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 205,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b2/main/ep20/lines/",
+  "ext": "mp3",
+  "count": 205,
+  "ver": "1f231741",
+  "prefix": "tr-b2-ep20"
+ },
+ "arVtt": "ep20.ar.vtt",
+ "arVttBytes": 20138,
+ "arVttSha256": "7bae3f696a4210bc21ebdc5136298320cd5c009c00d51da9609afbadb762b01b",
+ "arabicLatinLines": []
+}
