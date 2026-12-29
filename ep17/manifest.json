@@ -1,0 +1,41 @@
+{
+ "id": "tr-b2-ep17",
+ "order": 17,
+ "level": "B2",
+ "language": "tr",
+ "titleEn": "Kısa Konuşma",
+ "titleAr": "الكلمة",
+ "durationSeconds": 926.62,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21865869,
+   "sha256": "fe7e03262adb6025fcb38d8d06b7d0474e502a048677a3d6e81d253b318cf3ef"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15057850,
+   "sha256": "20d7697d5ef66e26093278b426c99f0a91484ed5db83a2f7783fb1cf56ff9023"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12077585,
+   "sha256": "307db27fa4662f5d0ff721a1ed03978b95da699b14b387f72cee27900d735d98"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 212,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b2/main/ep17/lines/",
+  "ext": "mp3",
+  "count": 212,
+  "ver": "0679c69c",
+  "prefix": "tr-b2-ep17"
+ },
+ "arVtt": "ep17.ar.vtt",
+ "arVttBytes": 20020,
+ "arVttSha256": "e5f1d6032513d2defe3885066a9290d00f67b35abee59274c0c998ccc3f63c54",
+ "arabicLatinLines": []
+}
