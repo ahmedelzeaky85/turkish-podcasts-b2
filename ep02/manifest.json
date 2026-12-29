@@ -1,0 +1,41 @@
+{
+ "id": "tr-b2-ep02",
+ "order": 2,
+ "level": "B2",
+ "language": "tr",
+ "titleEn": "Cevap",
+ "titleAr": "الجواب",
+ "durationSeconds": 944.22,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22530267,
+   "sha256": "856711a405275ec2d3a84d25ca71c4aaf5b45cc78c1b1700d5f8a1041fcfb37d"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15437433,
+   "sha256": "a84599ff3c164a34b3c6a1cd68e140cdbbcb6a68435c95014edd8cf1874191af"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12348665,
+   "sha256": "61c2fd2f4173f50231739a91f4ff7833e28558cd53d08205c30194dd9de77f71"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 228,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b2/main/ep02/lines/",
+  "ext": "mp3",
+  "count": 228,
+  "ver": "73f234a3",
+  "prefix": "tr-b2-ep02"
+ },
+ "arVtt": "ep02.ar.vtt",
+ "arVttBytes": 21627,
+ "arVttSha256": "587aa348c41168dc4f836d3bcf2a5f36336db544f8c82c1d67ac44799451fa9e",
+ "arabicLatinLines": []
+}
