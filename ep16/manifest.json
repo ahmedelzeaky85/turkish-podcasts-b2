@@ -1,0 +1,41 @@
+{
+ "id": "tr-b2-ep16",
+ "order": 16,
+ "level": "B2",
+ "language": "tr",
+ "titleEn": "Sevilmeyen İş",
+ "titleAr": "العمل غير المحبوب",
+ "durationSeconds": 929.98,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21988987,
+   "sha256": "129d86ed04a3fbd26eb8b1795cdfc2ed6f7502337f903ae67edde1257bbb1e3a"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15116091,
+   "sha256": "e9a220618fcae94563507fccfa24c9c5c21ab326fee4bc27b8c1caa4907607d5"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12129831,
+   "sha256": "412fc09e55b520f095de1862fabc88e360c79e01a627093a0f9477f699089abb"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 216,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b2/main/ep16/lines/",
+  "ext": "mp3",
+  "count": 216,
+  "ver": "a057c8d3",
+  "prefix": "tr-b2-ep16"
+ },
+ "arVtt": "ep16.ar.vtt",
+ "arVttBytes": 20029,
+ "arVttSha256": "83957d0b85bf3cfb75b406ff7144432f7497e3b30d3a700d949c37fcd8330680",
+ "arabicLatinLines": []
+}

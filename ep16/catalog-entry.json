@@ -1,0 +1,1784 @@
+{
+ "id": "tr-b2-ep16",
+ "kind": "podcast",
+ "level": "B2",
+ "order": 16,
+ "titleEn": "Sevilmeyen İş",
+ "titleAr": "العمل غير المحبوب",
+ "productionStatus": "ready",
+ "voiceRevision": "tr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 929.98,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b2/main/ep16/720.mp4",
+   "bytes": 21988987,
+   "producerVerified": false,
+   "sha256": "129d86ed04a3fbd26eb8b1795cdfc2ed6f7502337f903ae67edde1257bbb1e3a"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b2/main/ep16/480.mp4",
+   "bytes": 15116091,
+   "producerVerified": false,
+   "sha256": "e9a220618fcae94563507fccfa24c9c5c21ab326fee4bc27b8c1caa4907607d5"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b2/main/ep16/240.mp4",
+   "bytes": 12129831,
+   "producerVerified": false,
+   "sha256": "412fc09e55b520f095de1862fabc88e360c79e01a627093a0f9477f699089abb"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b2/main/ep16/ep16.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Elif",
+   "en": "Herkese merhaba ve «Türkçe Kolay»a tekrar hoş geldiniz. Türkçeyi adım adım öğreten podcast.",
+   "ar": "مرحباً بعودتكم إلى «توركجه كولاي»، البودكاست الذي يعلّمكم التركية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.32
+  },
+  {
+   "n": 2,
+   "speaker": "Elif",
+   "en": "Bu, dördüncü seviye, on altıncı bölüm.",
+   "ar": "هذا هو المستوى المتوسط الثاني، الحلقة السادسة عشرة.",
+   "start": 7.67,
+   "end": 11.23
+  },
+  {
+   "n": 3,
+   "speaker": "Elif",
+   "en": "Bu bölümde Kerem bölümde kimsenin istemediği bir işi alıyor.",
+   "ar": "في هذه الحلقة يتولى كريم عملاً لا يريده أحد في القسم.",
+   "start": 11.58,
+   "end": 16.14
+  },
+  {
+   "n": 4,
+   "speaker": "Elif",
+   "en": "İki hafta bodrum. Dört yüz koli. Ve 1998'den kalma bir dosya.",
+   "ar": "أسبوعان في القبو. أربعمئة صندوق. وملف من عام 1998.",
+   "start": 16.49,
+   "end": 23.17
+  },
+  {
+   "n": 5,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlıyoruz.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 23.52,
+   "end": 26.16
+  },
+  {
+   "n": 6,
+   "speaker": "Elif",
+   "en": "Önce konuşmayı dinleyin, sonra bir daha dinleyin ve yüksek sesle tekrar edin.",
+   "ar": "استمعوا إلى المحادثة أولاً، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 26.51,
+   "end": 33.47
+  },
+  {
+   "n": 7,
+   "speaker": "Elif",
+   "en": "Hikâye üç bölümden oluşuyor. Her bölümden sonra önemli cümleleri tekrar ediyorum.",
+   "ar": "تتكوّن القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 33.82,
+   "end": 40.42
+  },
+  {
+   "n": 8,
+   "speaker": "Elif",
+   "en": "Sonunda on cümle tekrar ediyoruz ve siz yüksek sesle cevap veriyorsunuz.",
+   "ar": "وفي النهاية نراجع عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 40.77,
+   "end": 46.65
+  },
+  {
+   "n": 9,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlayalım.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 47.65,
+   "end": 50.01
+  },
+  {
+   "n": 10,
+   "speaker": "Elif",
+   "en": "Birinci bölüm: görev.",
+   "ar": "الجزء الأولى: المهمة.",
+   "start": 51.01,
+   "end": 53.25
+  },
+  {
+   "n": 11,
+   "speaker": "Elif",
+   "en": "Kötü haber almış gibi görünüyorsun.",
+   "ar": "تبدو كمن تلقى خبراً سيئاً.",
+   "start": 53.6,
+   "end": 56.04
+  },
+  {
+   "n": 12,
+   "speaker": "Kerem",
+   "en": "Bir iş aldım.",
+   "ar": "توليت عملاً.",
+   "start": 56.39,
+   "end": 57.91
+  },
+  {
+   "n": 13,
+   "speaker": "Elif",
+   "en": "Bu senin işin.",
+   "ar": "هذا عملك.",
+   "start": 58.26,
+   "end": 59.78
+  },
+  {
+   "n": 14,
+   "speaker": "Kerem",
+   "en": "Bu benim işim değil. Bu bir ceza.",
+   "ar": "هذا ليس عملي. هذا عقاب.",
+   "start": 60.13,
+   "end": 62.77
+  },
+  {
+   "n": 15,
+   "speaker": "Elif",
+   "en": "Ne?",
+   "ar": "ما هو؟",
+   "start": 63.12,
+   "end": 64.08
+  },
+  {
+   "n": 16,
+   "speaker": "Kerem",
+   "en": "Bodrum. Eski arşiv. Yirmi yıldır aşağıda duran her şey.",
+   "ar": "القبو. الأرشيف القديم. كل ما يقبع هناك منذ عشرين سنة.",
+   "start": 64.43,
+   "end": 69.63
+  },
+  {
+   "n": 17,
+   "speaker": "Elif",
+   "en": "Ne yapacaksın?",
+   "ar": "وماذا ستفعل به؟",
+   "start": 69.98,
+   "end": 71.5
+  },
+  {
+   "n": 18,
+   "speaker": "Kerem",
+   "en": "Sıralayacağım. Atılması gerekeni atacağım. Kalanı tarayacağım.",
+   "ar": "سأرتبه. سأرمي ما يمكن رميه. والباقي سأمسحه ضوئياً.",
+   "start": 71.85,
+   "end": 76.53
+  },
+  {
+   "n": 19,
+   "speaker": "Elif",
+   "en": "Kaç koli?",
+   "ar": "كم صندوقاً؟",
+   "start": 76.88,
+   "end": 78.24
+  },
+  {
+   "n": 20,
+   "speaker": "Kerem",
+   "en": "Dört yüz. Belki daha fazla.",
+   "ar": "أربعمئة. ربما أكثر.",
+   "start": 78.59,
+   "end": 81.15
+  },
+  {
+   "n": 21,
+   "speaker": "Elif",
+   "en": "Ne kadar vaktin var?",
+   "ar": "وكم عندك من وقت؟",
+   "start": 81.5,
+   "end": 83.46
+  },
+  {
+   "n": 22,
+   "speaker": "Kerem",
+   "en": "İki hafta. Tek başıma.",
+   "ar": "أسبوعان. وحدي.",
+   "start": 83.81,
+   "end": 86.25
+  },
+  {
+   "n": 23,
+   "speaker": "Elif",
+   "en": "Neden sen?",
+   "ar": "لماذا أنت؟",
+   "start": 86.6,
+   "end": 88.28
+  },
+  {
+   "n": 24,
+   "speaker": "Kerem",
+   "en": "Çünkü kadrolu sözleşmesi olan en yeni benim.",
+   "ar": "لأنني الأحدث ممن عندهم عقد دائم.",
+   "start": 88.63,
+   "end": 92.35
+  },
+  {
+   "n": 25,
+   "speaker": "Elif",
+   "en": "Bu adil değil.",
+   "ar": "هذا ليس عادلاً.",
+   "start": 92.7,
+   "end": 94.46
+  },
+  {
+   "n": 26,
+   "speaker": "Kerem",
+   "en": "Bu sıra.",
+   "ar": "هذا هو الترتيب.",
+   "start": 94.81,
+   "end": 96.05
+  },
+  {
+   "n": 27,
+   "speaker": "Elif",
+   "en": "Hayır dedin mi?",
+   "ar": "هل قلت لا؟",
+   "start": 96.4,
+   "end": 97.8
+  },
+  {
+   "n": 28,
+   "speaker": "Kerem",
+   "en": "Başkasının yapıp yapamayacağını sordum.",
+   "ar": "سألت إن كان يمكن لغيري أن يفعلها.",
+   "start": 98.15,
+   "end": 101.39
+  },
+  {
+   "n": 29,
+   "speaker": "Elif",
+   "en": "Ee?",
+   "ar": "وإذن؟",
+   "start": 101.74,
+   "end": 102.66
+  },
+  {
+   "n": 30,
+   "speaker": "Kerem",
+   "en": "«Başkası yapamaz» dedi.",
+   "ar": "قال: «لا يمكن لغيرك».",
+   "start": 103.01,
+   "end": 105.37
+  },
+  {
+   "n": 31,
+   "speaker": "Elif",
+   "en": "Sonra?",
+   "ar": "ثم؟",
+   "start": 105.72,
+   "end": 106.92
+  },
+  {
+   "n": 32,
+   "speaker": "Kerem",
+   "en": "Sonra evet dedim. Yine.",
+   "ar": "ثم قلت نعم. مرة أخرى.",
+   "start": 107.27,
+   "end": 110.07
+  },
+  {
+   "n": 33,
+   "speaker": "Elif",
+   "en": "Bodrum yüzünden mi?",
+   "ar": "بسبب القبو؟",
+   "start": 110.42,
+   "end": 112.22
+  },
+  {
+   "n": 34,
+   "speaker": "Kerem",
+   "en": "Bodrum yüzünden ve iki hafta başka hiçbir şey yapamayacağım için.",
+   "ar": "بسبب القبو، ولأنني لن أستطيع فعل أي شيء آخر لأسبوعين.",
+   "start": 112.57,
+   "end": 117.73
+  },
+  {
+   "n": 35,
+   "speaker": "Elif",
+   "en": "Peki proje?",
+   "ar": "وماذا عن المشروع؟",
+   "start": 118.08,
+   "end": 119.64
+  },
+  {
+   "n": 36,
+   "speaker": "Kerem",
+   "en": "Proje bekleyecek. İki hafta.",
+   "ar": "المشروع سينتظر. أسبوعين.",
+   "start": 119.99,
+   "end": 122.67
+  },
+  {
+   "n": 37,
+   "speaker": "Elif",
+   "en": "Yeni gelenin yetiştirilmesi?",
+   "ar": "وتدريب الوافد الجديد؟",
+   "start": 123.02,
+   "end": 125.5
+  },
+  {
+   "n": 38,
+   "speaker": "Kerem",
+   "en": "Onur tek başına yapacak. Başarabileceğini söyledi.",
+   "ar": "سيفعلها أونور وحده. قال إنه يستطيع.",
+   "start": 125.85,
+   "end": 129.65
+  },
+  {
+   "n": 39,
+   "speaker": "Elif",
+   "en": "Başarır. O akıllı.",
+   "ar": "سيستطيع. هو ذكي.",
+   "start": 130.0,
+   "end": 132.0
+  },
+  {
+   "n": 40,
+   "speaker": "Kerem",
+   "en": "Biliyorum. En kötüsü de bu.",
+   "ar": "أعرف. وهذا أسوأ شيء.",
+   "start": 132.35,
+   "end": 134.79
+  },
+  {
+   "n": 41,
+   "speaker": "Elif",
+   "en": "Neden?",
+   "ar": "لماذا؟",
+   "start": 135.14,
+   "end": 136.06
+  },
+  {
+   "n": 42,
+   "speaker": "Kerem",
+   "en": "Çünkü o zaman bana ihtiyaç olmayacak. İki hafta boyunca.",
+   "ar": "لأنهم حينها لن يحتاجوني. طوال أسبوعين.",
+   "start": 136.41,
+   "end": 140.57
+  },
+  {
+   "n": 43,
+   "speaker": "Elif",
+   "en": "Belki o iki haftaya senin ihtiyacın var.",
+   "ar": "ربما أنت تحتاج هذين الأسبوعين.",
+   "start": 140.92,
+   "end": 144.4
+  },
+  {
+   "n": 44,
+   "speaker": "Kerem",
+   "en": "Neye?",
+   "ar": "لماذا؟",
+   "start": 144.75,
+   "end": 145.83
+  },
+  {
+   "n": 45,
+   "speaker": "Elif",
+   "en": "Kimseden bir şey istemediğin bir şeye.",
+   "ar": "لشيء لا يطلبه منك أحد.",
+   "start": 146.18,
+   "end": 148.9
+  },
+  {
+   "n": 46,
+   "speaker": "Kerem",
+   "en": "Bodrumda mı?",
+   "ar": "في القبو؟",
+   "start": 149.25,
+   "end": 150.49
+  },
+  {
+   "n": 47,
+   "speaker": "Elif",
+   "en": "Bodrum sessiz. Bu nadir bir şey.",
+   "ar": "القبو هادئ. وهذا شيء نادر.",
+   "start": 150.84,
+   "end": 153.92
+  },
+  {
+   "n": 48,
+   "speaker": "Kerem",
+   "en": "Soğuk ve kâğıt kokuyor.",
+   "ar": "بارد ورائحته ورق.",
+   "start": 154.27,
+   "end": 156.59
+  },
+  {
+   "n": 49,
+   "speaker": "Elif",
+   "en": "Onu demek istedim.",
+   "ar": "هذا ما قصدته.",
+   "start": 156.94,
+   "end": 158.42
+  },
+  {
+   "n": 50,
+   "speaker": "Elif",
+   "en": "Birinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الأولى.",
+   "start": 159.42,
+   "end": 162.38
+  },
+  {
+   "n": 51,
+   "speaker": "Elif",
+   "en": "Kerem'e kimsenin istemediği iş verildi: bodrumdaki eski arşiv.",
+   "ar": "أُسند إلى كريم عمل لم يرده أحد: الأرشيف القديم في القبو.",
+   "start": 162.73,
+   "end": 168.13
+  },
+  {
+   "n": 52,
+   "speaker": "Elif",
+   "en": "Bir daha: Kerem'e kimsenin istemediği iş verildi: bodrumdaki eski arşiv.",
+   "ar": "مرة أخرى: أُسند إلى كريم عمل لم يرده أحد: الأرشيف القديم في القبو.",
+   "start": 168.48,
+   "end": 175.96
+  },
+  {
+   "n": 53,
+   "speaker": "Elif",
+   "en": "Dört yüz koli, iki hafta, tek başına.",
+   "ar": "أربعمئة صندوق، أسبوعان، ووحده.",
+   "start": 176.31,
+   "end": 180.75
+  },
+  {
+   "n": 54,
+   "speaker": "Elif",
+   "en": "Bir daha: Dört yüz koli, iki hafta, tek başına.",
+   "ar": "مرة أخرى: أربعمئة صندوق، أسبوعان، ووحده.",
+   "start": 181.1,
+   "end": 186.18
+  },
+  {
+   "n": 55,
+   "speaker": "Elif",
+   "en": "«Kadrolu sözleşmesi olan en yeni benim» diyor.",
+   "ar": "يقول: «أنا الأحدث ممن عندهم عقد دائم».",
+   "start": 186.53,
+   "end": 190.41
+  },
+  {
+   "n": 56,
+   "speaker": "Elif",
+   "en": "Bir daha: «Kadrolu sözleşmesi olan en yeni benim» diyor.",
+   "ar": "مرة أخرى: يقول: «أنا الأحدث ممن عندهم عقد دائم».",
+   "start": 190.76,
+   "end": 195.92
+  },
+  {
+   "n": 57,
+   "speaker": "Elif",
+   "en": "Yine evet dedi; başkasının yapıp yapamayacağını sorduktan sonra.",
+   "ar": "قال نعم مرة أخرى؛ بعد أن سأل إن كان يمكن لغيري فعلها.",
+   "start": 196.27,
+   "end": 201.31
+  },
+  {
+   "n": 58,
+   "speaker": "Elif",
+   "en": "Bir daha: Yine evet dedi; başkasının yapıp yapamayacağını sorduktan sonra.",
+   "ar": "مرة أخرى: قال نعم مرة أخرى؛ بعد أن سأل إن كان يمكن لغيري فعلها.",
+   "start": 201.66,
+   "end": 207.82
+  },
+  {
+   "n": 59,
+   "speaker": "Elif",
+   "en": "Proje iki hafta bekleyecek; Onur yetiştirmeyi tek başına yapacak.",
+   "ar": "المشروع سينتظر أسبوعين؛ وسيتولى أونور التدريب وحده.",
+   "start": 208.17,
+   "end": 214.05
+  },
+  {
+   "n": 60,
+   "speaker": "Elif",
+   "en": "Bir daha: Proje iki hafta bekleyecek; Onur yetiştirmeyi tek başına yapacak.",
+   "ar": "مرة أخرى: المشروع سينتظر أسبوعين؛ وسيتولى أونور التدريب وحده.",
+   "start": 214.4,
+   "end": 220.68
+  },
+  {
+   "n": 61,
+   "speaker": "Elif",
+   "en": "«Bodrum sessiz. Bu nadir bir şey.»",
+   "ar": "«القبو هادئ. وهذا شيء نادر».",
+   "start": 221.03,
+   "end": 224.43
+  },
+  {
+   "n": 62,
+   "speaker": "Elif",
+   "en": "Bir daha: «Bodrum sessiz. Bu nadir bir şey.»",
+   "ar": "مرة أخرى: «القبو هادئ. وهذا شيء نادر».",
+   "start": 224.78,
+   "end": 229.5
+  },
+  {
+   "n": 63,
+   "speaker": "Elif",
+   "en": "Ikinci bölüm: bodrum.",
+   "ar": "الجزء الثانية: القبو.",
+   "start": 230.5,
+   "end": 232.9
+  },
+  {
+   "n": 64,
+   "speaker": "Elif",
+   "en": "Ee? Bodrumdaki ilk gün?",
+   "ar": "وإذن؟ أول يوم في القبو؟",
+   "start": 233.25,
+   "end": 235.89
+  },
+  {
+   "n": 65,
+   "speaker": "Kerem",
+   "en": "Toz. Her yerde toz.",
+   "ar": "غبار. غبار في كل مكان.",
+   "start": 236.24,
+   "end": 239.0
+  },
+  {
+   "n": 66,
+   "speaker": "Elif",
+   "en": "Masken var mı?",
+   "ar": "هل عندك كمامة؟",
+   "start": 239.35,
+   "end": 240.95
+  },
+  {
+   "n": 67,
+   "speaker": "Kerem",
+   "en": "Maskem ve eldivenim var. Amir bunu düşünmüş.",
+   "ar": "عندي كمامة وقفازات. المشرف فكر في ذلك.",
+   "start": 241.3,
+   "end": 245.3
+  },
+  {
+   "n": 68,
+   "speaker": "Elif",
+   "en": "Hiç değilse.",
+   "ar": "على الأقل.",
+   "start": 245.65,
+   "end": 247.05
+  },
+  {
+   "n": 69,
+   "speaker": "Kerem",
+   "en": "İki bin on beş kolileriyle başladım. Kolaydı.",
+   "ar": "بدأت بصناديق عام 2015. كانت سهلة.",
+   "start": 247.4,
+   "end": 251.04
+  },
+  {
+   "n": 70,
+   "speaker": "Elif",
+   "en": "Sonra?",
+   "ar": "ثم؟",
+   "start": 251.39,
+   "end": 252.55
+  },
+  {
+   "n": 71,
+   "speaker": "Kerem",
+   "en": "Sonra eskiler geldi. İki bin beş. Bin dokuz yüz doksan dokuz. Bin dokuz yüz doksan sekiz.",
+   "ar": "ثم جاءت القديمة. 2005. 1999. 1998.",
+   "start": 252.9,
+   "end": 259.66
+  },
+  {
+   "n": 72,
+   "speaker": "Elif",
+   "en": "Şirket kaç yaşında?",
+   "ar": "كم عمر الشركة؟",
+   "start": 260.01,
+   "end": 262.01
+  },
+  {
+   "n": 73,
+   "speaker": "Kerem",
+   "en": "Bin dokuz yüz doksan dörtten beri var. Kurucusu Wendt adında biriymiş.",
+   "ar": "موجودة منذ 1994. مؤسسها كان رجلاً اسمه فندت.",
+   "start": 262.36,
+   "end": 268.04
+  },
+  {
+   "n": 74,
+   "speaker": "Elif",
+   "en": "Eski kolilerde ne var?",
+   "ar": "وماذا في الصناديق القديمة؟",
+   "start": 268.39,
+   "end": 270.63
+  },
+  {
+   "n": 75,
+   "speaker": "Kerem",
+   "en": "Faturalar. Sözleşmeler. Mektuplar. Ve kimsenin artık ihtiyacı olmayan çok şey.",
+   "ar": "فواتير. عقود. رسائل. وكثير مما لا يحتاجه أحد بعد الآن.",
+   "start": 270.98,
+   "end": 277.98
+  },
+  {
+   "n": 76,
+   "speaker": "Elif",
+   "en": "Ne yapıyorsun onlarla?",
+   "ar": "وماذا تفعل بها؟",
+   "start": 278.33,
+   "end": 280.29
+  },
+  {
+   "n": 77,
+   "speaker": "Kerem",
+   "en": "On yıldan eski olan ve sözleşmeyle ilgisi olmayan gidiyor.",
+   "ar": "ما هو أقدم من عشر سنوات ولا علاقة له بعقد يُرمى.",
+   "start": 280.64,
+   "end": 285.48
+  },
+  {
+   "n": 78,
+   "speaker": "Elif",
+   "en": "Buna kim karar veriyor?",
+   "ar": "ومن يقرر ذلك؟",
+   "start": 285.83,
+   "end": 287.87
+  },
+  {
+   "n": 79,
+   "speaker": "Kerem",
+   "en": "Ben. Kâğıtta yazan kurala göre.",
+   "ar": "أنا. حسب القاعدة المكتوبة على الورقة.",
+   "start": 288.22,
+   "end": 291.34
+  },
+  {
+   "n": 80,
+   "speaker": "Elif",
+   "en": "Yani şirketin neyi unutacağına sen karar veriyorsun.",
+   "ar": "أي أنت تقرر ما ستنساه الشركة.",
+   "start": 291.69,
+   "end": 295.57
+  },
+  {
+   "n": 81,
+   "speaker": "Kerem",
+   "en": "Ben böyle bakmamıştım.",
+   "ar": "لم أنظر إليها هكذا.",
+   "start": 295.92,
+   "end": 297.72
+  },
+  {
+   "n": 82,
+   "speaker": "Elif",
+   "en": "Ee? Ne buldun?",
+   "ar": "وإذن؟ ماذا وجدت؟",
+   "start": 298.07,
+   "end": 299.91
+  },
+  {
+   "n": 83,
+   "speaker": "Kerem",
+   "en": "Bir dosya. Bin dokuz yüz doksan sekiz kolisinde, en altta.",
+   "ar": "ملفاً. في صندوق 1998، في الأسفل.",
+   "start": 300.26,
+   "end": 304.58
+  },
+  {
+   "n": 84,
+   "speaker": "Elif",
+   "en": "İçinde ne var?",
+   "ar": "ماذا فيه؟",
+   "start": 304.93,
+   "end": 306.65
+  },
+  {
+   "n": 85,
+   "speaker": "Kerem",
+   "en": "Bir kira sözleşmesi. Sanayi Caddesi'nde bir depo için.",
+   "ar": "عقد إيجار. لمخزن في شارع الصناعة.",
+   "start": 307.0,
+   "end": 311.44
+  },
+  {
+   "n": 86,
+   "speaker": "Elif",
+   "en": "Ee?",
+   "ar": "وإذن؟",
+   "start": 311.79,
+   "end": 312.87
+  },
+  {
+   "n": 87,
+   "speaker": "Kerem",
+   "en": "Sözleşme hâlâ yürürlükte. Hiç feshedilmemiş.",
+   "ar": "العقد ساري حتى الآن. لم يُفسخ قط.",
+   "start": 313.22,
+   "end": 317.06
+  },
+  {
+   "n": 88,
+   "speaker": "Elif",
+   "en": "Ne kadar tutuyor?",
+   "ar": "وكم تبلغ كلفته؟",
+   "start": 317.41,
+   "end": 318.97
+  },
+  {
+   "n": 89,
+   "speaker": "Kerem",
+   "en": "Ayda dört yüz lira. Bin dokuz yüz doksan sekizden beri.",
+   "ar": "أربعمئة ليرة شهرياً. منذ 1998.",
+   "start": 319.32,
+   "end": 323.8
+  },
+  {
+   "n": 90,
+   "speaker": "Elif",
+   "en": "Bu...",
+   "ar": "هذا...",
+   "start": 324.15,
+   "end": 325.31
+  },
+  {
+   "n": 91,
+   "speaker": "Kerem",
+   "en": "Hesapladım. Yüz bin liranın üzerinde.",
+   "ar": "حسبت. أكثر من مئة ألف ليرة.",
+   "start": 325.66,
+   "end": 329.22
+  },
+  {
+   "n": 92,
+   "speaker": "Elif",
+   "en": "Peki depo?",
+   "ar": "والمخزن؟",
+   "start": 329.57,
+   "end": 331.25
+  },
+  {
+   "n": 93,
+   "speaker": "Kerem",
+   "en": "Öğleden sonra gittim. Boş. Yıllardır boş.",
+   "ar": "ذهبت بعد الظهر. فارغ. فارغ منذ سنوات.",
+   "start": 331.6,
+   "end": 335.44
+  },
+  {
+   "n": 94,
+   "speaker": "Elif",
+   "en": "Kimse fark etmedi mi?",
+   "ar": "ألم يلاحظ أحد؟",
+   "start": 335.79,
+   "end": 337.79
+  },
+  {
+   "n": 95,
+   "speaker": "Kerem",
+   "en": "Kimse fark etmedi. Fatura otomatik ödeniyordu.",
+   "ar": "لم يلاحظ أحد. كانت الفاتورة تُدفع تلقائياً.",
+   "start": 338.14,
+   "end": 342.14
+  },
+  {
+   "n": 96,
+   "speaker": "Elif",
+   "en": "Yirmi altı yıldır.",
+   "ar": "ستة وعشرين عاماً.",
+   "start": 342.49,
+   "end": 344.33
+  },
+  {
+   "n": 97,
+   "speaker": "Kerem",
+   "en": "Yirmi altı yıldır.",
+   "ar": "ستة وعشرين عاماً.",
+   "start": 344.68,
+   "end": 346.44
+  },
+  {
+   "n": 98,
+   "speaker": "Elif",
+   "en": "Ve şimdi?",
+   "ar": "والآن؟",
+   "start": 346.79,
+   "end": 348.19
+  },
+  {
+   "n": 99,
+   "speaker": "Kerem",
+   "en": "Dosyayı masasına koydum. Bir notla birlikte.",
+   "ar": "وضعت الملف على طاولته. مع ورقة.",
+   "start": 348.54,
+   "end": 352.06
+  },
+  {
+   "n": 100,
+   "speaker": "Elif",
+   "en": "Notta ne yazıyor?",
+   "ar": "وماذا في الورقة؟",
+   "start": 352.41,
+   "end": 354.13
+  },
+  {
+   "n": 101,
+   "speaker": "Kerem",
+   "en": "«Sözleşme hâlâ yürürlükte. Depo boş. Altına bina yönetiminin numarasını yazdım.»",
+   "ar": "«العقد ساري حتى الآن. المخزن فارغ. وكتبت تحت ذلك رقم إدارة المبنى».",
+   "start": 354.48,
+   "end": 360.96
+  },
+  {
+   "n": 102,
+   "speaker": "Elif",
+   "en": "Sonra?",
+   "ar": "ثم؟",
+   "start": 361.31,
+   "end": 362.47
+  },
+  {
+   "n": 103,
+   "speaker": "Kerem",
+   "en": "Sonra yine bodruma indim. Daha iki yüz koli vardı.",
+   "ar": "ثم نزلت إلى القبو مرة أخرى. كان هناك مئتا صندوق.",
+   "start": 362.82,
+   "end": 367.58
+  },
+  {
+   "n": 104,
+   "speaker": "Elif",
+   "en": "Ikinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثانية.",
+   "start": 368.58,
+   "end": 371.22
+  },
+  {
+   "n": 105,
+   "speaker": "Elif",
+   "en": "İlk gün toz, maske ve eldiven; 2015 kolileri kolaydı.",
+   "ar": "اليوم الأول: غبار وكمامة وقفازات؛ وصناديق 2015 كانت سهلة.",
+   "start": 371.57,
+   "end": 377.01
+  },
+  {
+   "n": 106,
+   "speaker": "Elif",
+   "en": "Bir daha: İlk gün toz, maske ve eldiven; 2015 kolileri kolaydı.",
+   "ar": "مرة أخرى: اليوم الأول: غبار وكمامة وقفازات؛ وصناديق 2015 كانت سهلة.",
+   "start": 377.36,
+   "end": 385.16
+  },
+  {
+   "n": 107,
+   "speaker": "Elif",
+   "en": "On yıldan eski ve sözleşmeyle ilgisiz olan atılıyor.",
+   "ar": "ما هو أقدم من عشر سنوات ولا علاقة له بعقد يُرمى.",
+   "start": 385.51,
+   "end": 390.03
+  },
+  {
+   "n": 108,
+   "speaker": "Elif",
+   "en": "Bir daha: On yıldan eski ve sözleşmeyle ilgisiz olan atılıyor.",
+   "ar": "مرة أخرى: ما هو أقدم من عشر سنوات ولا علاقة له بعقد يُرمى.",
+   "start": 390.38,
+   "end": 396.66
+  },
+  {
+   "n": 109,
+   "speaker": "Elif",
+   "en": "1998 kolisinin en altında bir kira sözleşmesi buldu.",
+   "ar": "في أسفل صندوق 1998 وجد عقد إيجار.",
+   "start": 397.01,
+   "end": 402.41
+  },
+  {
+   "n": 110,
+   "speaker": "Elif",
+   "en": "Bir daha: 1998 kolisinin en altında bir kira sözleşmesi buldu.",
+   "ar": "مرة أخرى: في أسفل صندوق 1998 وجد عقد إيجار.",
+   "start": 402.76,
+   "end": 409.88
+  },
+  {
+   "n": 111,
+   "speaker": "Elif",
+   "en": "Sözleşme hâlâ yürürlükte: ayda dört yüz lira, yirmi altı yıldır.",
+   "ar": "العقد ساري: أربعمئة ليرة شهرياً، منذ ستة وعشرين عاماً.",
+   "start": 410.23,
+   "end": 416.43
+  },
+  {
+   "n": 112,
+   "speaker": "Elif",
+   "en": "Bir daha: Sözleşme hâlâ yürürlükte: ayda dört yüz lira, yirmi altı yıldır.",
+   "ar": "مرة أخرى: العقد ساري: أربعمئة ليرة شهرياً، منذ ستة وعشرين عاماً.",
+   "start": 416.78,
+   "end": 423.9
+  },
+  {
+   "n": 113,
+   "speaker": "Elif",
+   "en": "Depo boş; fatura otomatik ödeniyordu.",
+   "ar": "المخزن فارغ؛ وكانت الفاتورة تُدفع تلقائياً.",
+   "start": 424.25,
+   "end": 427.41
+  },
+  {
+   "n": 114,
+   "speaker": "Elif",
+   "en": "Bir daha: Depo boş; fatura otomatik ödeniyordu.",
+   "ar": "مرة أخرى: المخزن فارغ؛ وكانت الفاتورة تُدفع تلقائياً.",
+   "start": 427.76,
+   "end": 432.36
+  },
+  {
+   "n": 115,
+   "speaker": "Elif",
+   "en": "Dosyayı bir notla amirin masasına koydu.",
+   "ar": "وضع الملف مع ورقة على طاولة المشرف.",
+   "start": 432.71,
+   "end": 436.11
+  },
+  {
+   "n": 116,
+   "speaker": "Elif",
+   "en": "Bir daha: Dosyayı bir notla amirin masasına koydu.",
+   "ar": "مرة أخرى: وضع الملف مع ورقة على طاولة المشرف.",
+   "start": 436.46,
+   "end": 442.22
+  },
+  {
+   "n": 117,
+   "speaker": "Elif",
+   "en": "Üçüncü bölüm: sonuç.",
+   "ar": "الجزء الثالثة: النتيجة.",
+   "start": 443.22,
+   "end": 445.5
+  },
+  {
+   "n": 118,
+   "speaker": "Elif",
+   "en": "Ee? Tepki verdi mi?",
+   "ar": "وإذن؟ هل تفاعل؟",
+   "start": 445.85,
+   "end": 447.85
+  },
+  {
+   "n": 119,
+   "speaker": "Kerem",
+   "en": "Ertesi sabah beni aradı. Sekiz buçukta.",
+   "ar": "اتصل بي صباح اليوم التالي. في الثامنة والنصف.",
+   "start": 448.2,
+   "end": 451.44
+  },
+  {
+   "n": 120,
+   "speaker": "Elif",
+   "en": "Bu kadar erken mi?",
+   "ar": "بهذا البكور؟",
+   "start": 451.79,
+   "end": 453.55
+  },
+  {
+   "n": 121,
+   "speaker": "Kerem",
+   "en": "«Emin misiniz?» diye sordu. Ben de «bina yönetimiyle konuştum» dedim.",
+   "ar": "سأل: «هل أنت متأكد؟» فقلت: «تحدثت مع إدارة المبنى».",
+   "start": 453.9,
+   "end": 459.1
+  },
+  {
+   "n": 122,
+   "speaker": "Elif",
+   "en": "Sonra?",
+   "ar": "ثم؟",
+   "start": 459.45,
+   "end": 460.53
+  },
+  {
+   "n": 123,
+   "speaker": "Kerem",
+   "en": "Sonra «sözleşmeyi feshedin. Hemen. Yazılı olarak» dedi.",
+   "ar": "ثم قال: «افسخ العقد. فوراً. كتابةً».",
+   "start": 460.88,
+   "end": 465.96
+  },
+  {
+   "n": 124,
+   "speaker": "Elif",
+   "en": "Sen yaptın mı?",
+   "ar": "وهل فعلت؟",
+   "start": 466.31,
+   "end": 468.11
+  },
+  {
+   "n": 125,
+   "speaker": "Kerem",
+   "en": "Bina yönetimiyle telefonda konuştum. Ve mektubu yazdım.",
+   "ar": "تحدثت مع إدارة المبنى هاتفياً. وكتبت الخطاب.",
+   "start": 468.46,
+   "end": 473.38
+  },
+  {
+   "n": 126,
+   "speaker": "Elif",
+   "en": "O?",
+   "ar": "وهو؟",
+   "start": 473.73,
+   "end": 474.89
+  },
+  {
+   "n": 127,
+   "speaker": "Kerem",
+   "en": "Mektubu okudu ve imzaladı. Yorum yapmadan.",
+   "ar": "قرأ الخطاب ووقّعه. دون تعليق.",
+   "start": 475.24,
+   "end": 479.24
+  },
+  {
+   "n": 128,
+   "speaker": "Elif",
+   "en": "Yorum yapmadan mı?",
+   "ar": "دون تعليق؟",
+   "start": 479.59,
+   "end": 481.39
+  },
+  {
+   "n": 129,
+   "speaker": "Kerem",
+   "en": "Yorum yapmadan. Sonra «bodrumda kaç koli kaldı?» diye sordu.",
+   "ar": "دون تعليق. ثم سأل: «كم صندوقاً بقي في القبو؟».",
+   "start": 481.74,
+   "end": 487.1
+  },
+  {
+   "n": 130,
+   "speaker": "Elif",
+   "en": "Ee?",
+   "ar": "وإذن؟",
+   "start": 487.45,
+   "end": 488.49
+  },
+  {
+   "n": 131,
+   "speaker": "Kerem",
+   "en": "«İki yüz elli» dedim. Ve «bir hafta daha alın» dedi.",
+   "ar": "قلت: «مئتان وخمسون». فقال: «خذ أسبوعاً آخر».",
+   "start": 488.84,
+   "end": 493.0
+  },
+  {
+   "n": 132,
+   "speaker": "Elif",
+   "en": "Bu bir uzatma.",
+   "ar": "هذا تمديد.",
+   "start": 493.35,
+   "end": 494.99
+  },
+  {
+   "n": 133,
+   "speaker": "Kerem",
+   "en": "Bu bir uzatma.",
+   "ar": "هذا تمديد.",
+   "start": 495.34,
+   "end": 497.06
+  },
+  {
+   "n": 134,
+   "speaker": "Elif",
+   "en": "Peki proje?",
+   "ar": "وماذا عن المشروع؟",
+   "start": 497.41,
+   "end": 499.09
+  },
+  {
+   "n": 135,
+   "speaker": "Kerem",
+   "en": "Onur projeyi ilerletti. Cuma günü her şeyi bana gönderdi.",
+   "ar": "دفع أونور المشروع إلى الأمام. وأرسل لي كل شيء يوم الجمعة.",
+   "start": 499.44,
+   "end": 504.8
+  },
+  {
+   "n": 136,
+   "speaker": "Elif",
+   "en": "Sen?",
+   "ar": "وأنت؟",
+   "start": 505.15,
+   "end": 506.15
+  },
+  {
+   "n": 137,
+   "speaker": "Kerem",
+   "en": "Okudum ve «bensiz de oluyormuş» diye düşündüm. Sonra sakinleştim.",
+   "ar": "قرأته وفكرت: «يمضي الأمر دوني أيضاً». ثم هدأت.",
+   "start": 506.5,
+   "end": 512.06
+  },
+  {
+   "n": 138,
+   "speaker": "Elif",
+   "en": "Sakinleştin mi?",
+   "ar": "هدأت؟",
+   "start": 512.41,
+   "end": 514.01
+  },
+  {
+   "n": 139,
+   "speaker": "Kerem",
+   "en": "Sakinleştim. Üzülmedim.",
+   "ar": "هدأت. ولم أحزن.",
+   "start": 514.36,
+   "end": 516.8
+  },
+  {
+   "n": 140,
+   "speaker": "Elif",
+   "en": "Amir sonunda ne dedi?",
+   "ar": "وماذا قال المشرف في النهاية؟",
+   "start": 517.15,
+   "end": 519.43
+  },
+  {
+   "n": 141,
+   "speaker": "Kerem",
+   "en": "Cuma günü beni odasına çağırdı. Elinde sayılarla dolu bir kâğıt vardı.",
+   "ar": "استدعاني إلى مكتبه يوم الجمعة. وفي يده ورقة مليئة بالأرقام.",
+   "start": 519.78,
+   "end": 525.26
+  },
+  {
+   "n": 142,
+   "speaker": "Elif",
+   "en": "Hangi sayılar?",
+   "ar": "أي أرقام؟",
+   "start": 525.61,
+   "end": 527.29
+  },
+  {
+   "n": 143,
+   "speaker": "Kerem",
+   "en": "Masraflar. Ayda dört yüz lira. İki yüz seksen ay.",
+   "ar": "المصاريف. أربعمئة ليرة شهرياً. مئتان وثمانون شهراً.",
+   "start": 527.64,
+   "end": 531.96
+  },
+  {
+   "n": 144,
+   "speaker": "Elif",
+   "en": "Ee?",
+   "ar": "وإذن؟",
+   "start": 532.31,
+   "end": 533.43
+  },
+  {
+   "n": 145,
+   "speaker": "Kerem",
+   "en": "«Bu, bu bodrumda yapılan en iyi iş» dedi.",
+   "ar": "قال: «هذا أفضل عمل أُنجز في هذا القبو».",
+   "start": 533.78,
+   "end": 537.66
+  },
+  {
+   "n": 146,
+   "speaker": "Elif",
+   "en": "Kerem.",
+   "ar": "كريم.",
+   "start": 538.01,
+   "end": 539.09
+  },
+  {
+   "n": 147,
+   "speaker": "Kerem",
+   "en": "Sonra «iki hafta boyunca kimsenin görmek istemediği bir şeyi yaptınız» dedi.",
+   "ar": "ثم قال: «لأسبوعين فعلت شيئاً لم يرغب أحد في رؤيته».",
+   "start": 539.44,
+   "end": 545.24
+  },
+  {
+   "n": 148,
+   "speaker": "Elif",
+   "en": "Sen?",
+   "ar": "وأنت؟",
+   "start": 545.59,
+   "end": 546.63
+  },
+  {
+   "n": 149,
+   "speaker": "Kerem",
+   "en": "«Aşağısı sessizdi. Bu iyiydi» dedim.",
+   "ar": "قلت: «كان الأسفل هادئاً. وكان ذلك جيداً».",
+   "start": 546.98,
+   "end": 550.74
+  },
+  {
+   "n": 150,
+   "speaker": "Elif",
+   "en": "Böyle bir cümleyle ne yapılır?",
+   "ar": "وماذا يُفعل بجملة كهذه؟",
+   "start": 551.09,
+   "end": 553.61
+  },
+  {
+   "n": 151,
+   "speaker": "Kerem",
+   "en": "Saklanır.",
+   "ar": "تُحفظ.",
+   "start": 553.96,
+   "end": 555.28
+  },
+  {
+   "n": 152,
+   "speaker": "Elif",
+   "en": "Bugünün cümlesini söyle.",
+   "ar": "قل جملة اليوم.",
+   "start": 555.63,
+   "end": 557.95
+  },
+  {
+   "n": 153,
+   "speaker": "Kerem",
+   "en": "Kimsenin istemediği işti. Ve en önemlisiydi.",
+   "ar": "كان العمل الذي لم يرده أحد. وكان الأهم.",
+   "start": 558.3,
+   "end": 562.7
+  },
+  {
+   "n": 154,
+   "speaker": "Elif",
+   "en": "Bunu defterine yaz.",
+   "ar": "اكتبها في دفترك.",
+   "start": 563.05,
+   "end": 565.29
+  },
+  {
+   "n": 155,
+   "speaker": "Kerem",
+   "en": "Yazdım. Koli kaleminin arkasına, bodrumda.",
+   "ar": "كتبتها. على ظهر قلم الصناديق، في القبو.",
+   "start": 565.64,
+   "end": 569.4
+  },
+  {
+   "n": 156,
+   "speaker": "Elif",
+   "en": "Üçüncü bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثالثة.",
+   "start": 570.4,
+   "end": 573.56
+  },
+  {
+   "n": 157,
+   "speaker": "Elif",
+   "en": "Amir sabah sekiz buçukta aradı: «emin misiniz?»",
+   "ar": "اتصل المشرف في الثامنة والنصف: «هل أنت متأكد؟».",
+   "start": 573.91,
+   "end": 577.75
+  },
+  {
+   "n": 158,
+   "speaker": "Elif",
+   "en": "Bir daha: Amir sabah sekiz buçukta aradı: «emin misiniz?»",
+   "ar": "مرة أخرى: اتصل المشرف في الثامنة والنصف: «هل أنت متأكد؟».",
+   "start": 578.1,
+   "end": 583.78
+  },
+  {
+   "n": 159,
+   "speaker": "Elif",
+   "en": "«Sözleşmeyi feshedin, hemen, yazılı olarak» dedi.",
+   "ar": "قال: «افسخ العقد، فوراً، كتابةً».",
+   "start": 584.13,
+   "end": 588.25
+  },
+  {
+   "n": 160,
+   "speaker": "Elif",
+   "en": "Bir daha: «Sözleşmeyi feshedin, hemen, yazılı olarak» dedi.",
+   "ar": "مرة أخرى: قال: «افسخ العقد، فوراً، كتابةً».",
+   "start": 588.6,
+   "end": 594.6
+  },
+  {
+   "n": 161,
+   "speaker": "Elif",
+   "en": "Mektubu okudu ve imzaladı; yorum yapmadı.",
+   "ar": "قرأ الخطاب ووقّعه؛ ولم يعلّق.",
+   "start": 594.95,
+   "end": 598.83
+  },
+  {
+   "n": 162,
+   "speaker": "Elif",
+   "en": "Bir daha: Mektubu okudu ve imzaladı; yorum yapmadı.",
+   "ar": "مرة أخرى: قرأ الخطاب ووقّعه؛ ولم يعلّق.",
+   "start": 599.18,
+   "end": 605.18
+  },
+  {
+   "n": 163,
+   "speaker": "Elif",
+   "en": "«Bir hafta daha alın» dedi.",
+   "ar": "قال: «خذ أسبوعاً آخر».",
+   "start": 605.53,
+   "end": 607.93
+  },
+  {
+   "n": 164,
+   "speaker": "Elif",
+   "en": "Bir daha: «Bir hafta daha alın» dedi.",
+   "ar": "مرة أخرى: قال: «خذ أسبوعاً آخر».",
+   "start": 608.28,
+   "end": 612.24
+  },
+  {
+   "n": 165,
+   "speaker": "Elif",
+   "en": "Onur projeyi ilerletti; Kerem «bensiz de oluyormuş» diye düşündü ve sakinleşti.",
+   "ar": "دفع أونور المشروع؛ وفكر كريم «يمضي الأمر دوني أيضاً» وهدأ.",
+   "start": 612.59,
+   "end": 620.23
+  },
+  {
+   "n": 166,
+   "speaker": "Elif",
+   "en": "Bir daha: Onur projeyi ilerletti; Kerem «bensiz de oluyormuş» diye düşündü ve sakinleşti.",
+   "ar": "مرة أخرى: دفع أونور المشروع؛ وفكر كريم «يمضي الأمر دوني أيضاً» وهدأ.",
+   "start": 620.58,
+   "end": 629.22
+  },
+  {
+   "n": 167,
+   "speaker": "Elif",
+   "en": "«Bu bodrumda yapılan en iyi iş.»",
+   "ar": "«أفضل عمل أُنجز في هذا القبو».",
+   "start": 629.57,
+   "end": 632.65
+  },
+  {
+   "n": 168,
+   "speaker": "Elif",
+   "en": "Bir daha: «Bu bodrumda yapılan en iyi iş.»",
+   "ar": "مرة أخرى: «أفضل عمل أُنجز في هذا القبو».",
+   "start": 633.0,
+   "end": 637.28
+  },
+  {
+   "n": 169,
+   "speaker": "Elif",
+   "en": "Yeni kelimeler.",
+   "ar": "كلمات جديدة.",
+   "start": 638.28,
+   "end": 640.16
+  },
+  {
+   "n": 170,
+   "speaker": "Elif",
+   "en": "arşiv: eski belgelerin saklandığı yer.",
+   "ar": "الأرشيف: المكان الذي تُحفظ فيه الوثائق القديمة.",
+   "start": 640.51,
+   "end": 644.23
+  },
+  {
+   "n": 171,
+   "speaker": "Elif",
+   "en": "sıralamak: bir araya ait olanları gruplara ayırmak.",
+   "ar": "الترتيب: أن تضع ما ينتمي إلى بعضه في مجموعات.",
+   "start": 644.58,
+   "end": 649.42
+  },
+  {
+   "n": 172,
+   "speaker": "Elif",
+   "en": "kira sözleşmesi: bir yerin kiralanmasına dair sözleşme.",
+   "ar": "عقد الإيجار: عقد يتعلق باستئجار مكان.",
+   "start": 649.77,
+   "end": 654.69
+  },
+  {
+   "n": 173,
+   "speaker": "Elif",
+   "en": "feshetmek: bir sözleşmeyi süresi içinde bitirmek.",
+   "ar": "الفسخ: إنهاء عقد ضمن مدته.",
+   "start": 655.04,
+   "end": 659.56
+  },
+  {
+   "n": 174,
+   "speaker": "Elif",
+   "en": "fark etmek: önceden kimsenin görmediğini birden görmek.",
+   "ar": "الملاحظة: أن ترى فجأة ما لم يره أحد.",
+   "start": 659.91,
+   "end": 664.99
+  },
+  {
+   "n": 175,
+   "speaker": "Elif",
+   "en": "uzatma: süreyi daha uzun yapmak.",
+   "ar": "التمديد: أن تجعل المدة أطول.",
+   "start": 665.34,
+   "end": 669.1
+  },
+  {
+   "n": 176,
+   "speaker": "Elif",
+   "en": "saklamak: vermemek, yanında tutmak.",
+   "ar": "الاحتفاظ: ألا تعطي، وأن تبقي عندك.",
+   "start": 669.45,
+   "end": 673.25
+  },
+  {
+   "n": 177,
+   "speaker": "Elif",
+   "en": "bina yönetimi: bir binayla ilgilenen taraf.",
+   "ar": "إدارة المبنى: الجهة التي تعنى بمبنى.",
+   "start": 673.6,
+   "end": 677.76
+  },
+  {
+   "n": 178,
+   "speaker": "Elif",
+   "en": "Şimdi on cümle. Ben söylüyorum, siz tekrar edin.",
+   "ar": "الآن عشر جمل. أنا أقول، وأنتم تكرّرون.",
+   "start": 678.76,
+   "end": 683.2
+  },
+  {
+   "n": 179,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Bodrumdaki arşivi sıralamam gerekiyor.",
+   "ar": "كرّروا: عليّ أن أرتب الأرشيف في القبو.",
+   "start": 687.2,
+   "end": 692.2
+  },
+  {
+   "n": 180,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Dört yüz koli, iki hafta, tek başıma.",
+   "ar": "كرّروا: أربعمئة صندوق، أسبوعان، وحدي.",
+   "start": 696.2,
+   "end": 701.84
+  },
+  {
+   "n": 181,
+   "speaker": "Elif",
+   "en": "Tekrar edin: 1998'den bir dosya buldum.",
+   "ar": "كرّروا: وجدت ملفاً من 1998.",
+   "start": 705.84,
+   "end": 710.48
+  },
+  {
+   "n": 182,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Kira sözleşmesi hâlâ yürürlükte.",
+   "ar": "كرّروا: عقد الإيجار ساري حتى الآن.",
+   "start": 714.48,
+   "end": 719.56
+  },
+  {
+   "n": 183,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Depo boş. Yıllardır boş.",
+   "ar": "كرّروا: المخزن فارغ. فارغ منذ سنوات.",
+   "start": 723.56,
+   "end": 728.0
+  },
+  {
+   "n": 184,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Sözleşmeyi hemen feshedin.",
+   "ar": "كرّروا: افسخ العقد فوراً.",
+   "start": 732.0,
+   "end": 735.76
+  },
+  {
+   "n": 185,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Aşağısı sessizdi.",
+   "ar": "كرّروا: كان الأسفل هادئاً.",
+   "start": 739.76,
+   "end": 743.12
+  },
+  {
+   "n": 186,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Bu iyiydi.",
+   "ar": "كرّروا: وكان ذلك جيداً.",
+   "start": 747.12,
+   "end": 749.88
+  },
+  {
+   "n": 187,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Kimsenin istemediği işti.",
+   "ar": "كرّروا: كان العمل الذي لم يرده أحد.",
+   "start": 753.88,
+   "end": 757.72
+  },
+  {
+   "n": 188,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Ve en önemlisiydi.",
+   "ar": "كرّروا: وكان الأهم.",
+   "start": 761.72,
+   "end": 765.52
+  },
+  {
+   "n": 189,
+   "speaker": "Elif",
+   "en": "Şimdi kısa sorular. Cevabı duyacaksınız.",
+   "ar": "الآن أسئلة قصيرة. وستسمعون الجواب.",
+   "start": 766.52,
+   "end": 770.0
+  },
+  {
+   "n": 190,
+   "speaker": "Elif",
+   "en": "Kerem bodrumda ne yapacak?",
+   "ar": "ماذا سيفعل كريم في القبو؟",
+   "start": 770.35,
+   "end": 772.75
+  },
+  {
+   "n": 191,
+   "speaker": "Elif",
+   "en": "Cevap: sıralayacak, atacak ve tarayacak.",
+   "ar": "الجواب: سيرتب، وسيرمي، وسيمسح ضوئياً.",
+   "start": 773.1,
+   "end": 777.22
+  },
+  {
+   "n": 192,
+   "speaker": "Elif",
+   "en": "Ne buldu?",
+   "ar": "وماذا وجد؟",
+   "start": 777.57,
+   "end": 779.01
+  },
+  {
+   "n": 193,
+   "speaker": "Elif",
+   "en": "Cevap: 1998'den bir kira sözleşmesi.",
+   "ar": "الجواب: عقد إيجار من 1998.",
+   "start": 779.36,
+   "end": 784.16
+  },
+  {
+   "n": 194,
+   "speaker": "Elif",
+   "en": "Depo ayda kaç lira?",
+   "ar": "كم يبلغ المخزن شهرياً؟",
+   "start": 784.51,
+   "end": 786.67
+  },
+  {
+   "n": 195,
+   "speaker": "Elif",
+   "en": "Cevap: dört yüz lira.",
+   "ar": "الجواب: أربعمئة ليرة.",
+   "start": 787.02,
+   "end": 789.18
+  },
+  {
+   "n": 196,
+   "speaker": "Elif",
+   "en": "Depo kullanılıyor muydu?",
+   "ar": "وهل كان المخزن مستخدماً؟",
+   "start": 789.53,
+   "end": 791.53
+  },
+  {
+   "n": 197,
+   "speaker": "Elif",
+   "en": "Cevap: hayır, yıllardır boştu.",
+   "ar": "الجواب: لا، كان فارغاً منذ سنوات.",
+   "start": 791.88,
+   "end": 795.12
+  },
+  {
+   "n": 198,
+   "speaker": "Elif",
+   "en": "Amir sonunda ne dedi?",
+   "ar": "وماذا قال المشرف في النهاية؟",
+   "start": 795.47,
+   "end": 797.67
+  },
+  {
+   "n": 199,
+   "speaker": "Elif",
+   "en": "Cevap: «bu bodrumda yapılan en iyi iş».",
+   "ar": "الجواب: «أفضل عمل أُنجز في هذا القبو».",
+   "start": 798.02,
+   "end": 802.1
+  },
+  {
+   "n": 200,
+   "speaker": "Elif",
+   "en": "Şimdi alıştırma zamanı.",
+   "ar": "الآن وقت التمرين.",
+   "start": 803.1,
+   "end": 805.3
+  },
+  {
+   "n": 201,
+   "speaker": "Elif",
+   "en": "Birinci alıştırma: sevmediğiniz bir işi üç cümleyle anlatın: ne olduğunu, ne kadar sürdüğünü, ne kazandırdığını. Şimdi sıra sizde.",
+   "ar": "التمرين الأول: احكوا في ثلاث جمل عملاً لا تحبونه: ما هو، وكم استغرق، وماذا أفادكم. الآن دوركم.",
+   "start": 811.3,
+   "end": 822.18
+  },
+  {
+   "n": 202,
+   "speaker": "Elif",
+   "en": "İkinci alıştırma: «yüzünden», «rağmen» ve «sırasında» ile birer cümle kurun. Şimdi sıra sizde.",
+   "ar": "التمرين الثاني: صوغوا جملاً بصيغ «بسبب»، «رغم»، و«أثناء». الآن دوركم.",
+   "start": 828.18,
+   "end": 836.94
+  },
+  {
+   "n": 203,
+   "speaker": "Elif",
+   "en": "Üçüncü alıştırma: «-mak işi» yapısıyla üç cümle kurun: sıralamak, taramak, dizmek. Şimdi sıra sizde.",
+   "ar": "التمرين الثالث: صوغوا ثلاث جمل بمصدر الفعل: الترتيب، والمسح الضوئي، والصف. الآن دوركم.",
+   "start": 842.94,
+   "end": 853.86
+  },
+  {
+   "n": 204,
+   "speaker": "Elif",
+   "en": "Dördüncü alıştırma: kimsenin görmediği bir işi yaptığınız anı ve ne hissettiğinizi anlatın. Şimdi sıra sizde.",
+   "ar": "التمرين الرابع: احكوا لحظة قمتم فيها بعمل لم يره أحد، وما شعرتم به. الآن دوركم.",
+   "start": 859.86,
+   "end": 868.46
+  },
+  {
+   "n": 205,
+   "speaker": "Elif",
+   "en": "Bugün «Sevilmeyen İş» hikâyesini dinlediniz.",
+   "ar": "استمعتم اليوم إلى قصة «العمل غير المحبوب».",
+   "start": 868.81,
+   "end": 872.45
+  },
+  {
+   "n": 206,
+   "speaker": "Elif",
+   "en": "Kimsenin istemediği iş, çoğu zaman kimsenin bakmadığı yerdir.",
+   "ar": "العمل الذي لا يريده أحد هو غالباً المكان الذي لا ينظر إليه أحد.",
+   "start": 872.8,
+   "end": 877.88
+  },
+  {
+   "n": 207,
+   "speaker": "Elif",
+   "en": "Sessiz yerlerde bulunan şeyler, gürültülü toplantılarda konuşulmaz.",
+   "ar": "ما يُوجد في الأماكن الهادئة لا يُقال في الاجتماعات الصاخبة.",
+   "start": 878.23,
+   "end": 883.67
+  },
+  {
+   "n": 208,
+   "speaker": "Elif",
+   "en": "Gelecek bölümde bölüm bir kutlama yapacak ve Kerem konuşma yapmak zorunda kalacak.",
+   "ar": "في الحلقة القادمة يقيم القسم حفلاً، وسيضطر كريم إلى إلقاء كلمة.",
+   "start": 884.02,
+   "end": 890.46
+  },
+  {
+   "n": 209,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»ı dinlediğiniz için teşekkür ederim, dördüncü seviye.",
+   "ar": "شكراً لاستماعكم إلى «توركجه كولاي»، المستوى المتوسط الثاني.",
+   "start": 890.81,
+   "end": 895.29
+  },
+  {
+   "n": 210,
+   "speaker": "Elif",
+   "en": "Bu podcast, günlük videolarınızla birlikte ilerliyor.",
+   "ar": "هذا البودكاست يسير مع فيديوهاتكم اليومية.",
+   "start": 895.64,
+   "end": 899.6
+  },
+  {
+   "n": 211,
+   "speaker": "Elif",
+   "en": "Her gün videonuzu izleyin, cümlelerinizi öğrenin ve yüksek sesle konuşun.",
+   "ar": "شاهدوا فيديوكل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 899.95,
+   "end": 906.51
+  },
+  {
+   "n": 212,
+   "speaker": "Elif",
+   "en": "Adım adım, gün gün Türkçe konuşacaksınız.",
+   "ar": "خطوة بخطوة، ويوماً بعد يوم، ستتحدثون التركية.",
+   "start": 906.86,
+   "end": 910.9
+  },
+  {
+   "n": 213,
+   "speaker": "Elif",
+   "en": "Alıştırmaya devam, gülümsemeye devam, yakında görüşürüz.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 911.25,
+   "end": 916.13
+  },
+  {
+   "n": 214,
+   "speaker": "Elif",
+   "en": "Son bir kez sloganımız: dinleyin, tekrarlayın, hatırlayın.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 916.48,
+   "end": 922.12
+  },
+  {
+   "n": 215,
+   "speaker": "Elif",
+   "en": "Dinleyin. Tekrarlayın. Hatırlayın.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 922.47,
+   "end": 926.11
+  },
+  {
+   "n": 216,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»da bir sonraki bölümde görüşürüz.",
+   "ar": "إلى الحلقة القادمة في «توركجه كولاي».",
+   "start": 926.46,
+   "end": 929.98
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b2/main/ep16/lines/",
+  "ext": "mp3",
+  "count": 216,
+  "ver": "a057c8d3",
+  "prefix": "tr-b2-ep16"
+ }
+}
