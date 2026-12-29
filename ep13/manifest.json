@@ -1,0 +1,41 @@
+{
+ "id": "tr-b2-ep13",
+ "order": 13,
+ "level": "B2",
+ "language": "tr",
+ "titleEn": "Hayır",
+ "titleAr": "لا",
+ "durationSeconds": 920.99,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21809094,
+   "sha256": "fa8b67876c66c4474487772799752b9f9870e83db69368dd936203ab5764b9dc"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14875296,
+   "sha256": "f320c940d68e41aabbd871ba6cfcf13cc9f641d53ef51b7653dcc7531ba6d5e5"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11905450,
+   "sha256": "30fcb3057ea62d77f77c22dca7e7cbec122df6ea68270b80e83b2861eb97f7e0"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 227,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b2/main/ep13/lines/",
+  "ext": "mp3",
+  "count": 227,
+  "ver": "c08c40b5",
+  "prefix": "tr-b2-ep13"
+ },
+ "arVtt": "ep13.ar.vtt",
+ "arVttBytes": 20453,
+ "arVttSha256": "466b2eb2ef87befc8f82a35af10b1fd2c387711bf17a22e0b40787eb13b0d098",
+ "arabicLatinLines": []
+}
