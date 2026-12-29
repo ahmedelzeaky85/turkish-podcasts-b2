@@ -1,0 +1,41 @@
+{
+ "id": "tr-b2-ep08",
+ "order": 8,
+ "level": "B2",
+ "language": "tr",
+ "titleEn": "Para",
+ "titleAr": "المال",
+ "durationSeconds": 914.36,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21418191,
+   "sha256": "0c464c09dc39514fe3a109d28bc6315590d827c47f9b3637aeaaf64205ea3bcb"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14778119,
+   "sha256": "a38d6ec135d2e15fb0cab2e1fbe8d7cc6989a43c6466a9d259707afbe53f9d02"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11899657,
+   "sha256": "48ee34f3c3e7c138611e9730ad0d651d8c3ced7ad15610c1ced84313db9562e8"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 206,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b2/main/ep08/lines/",
+  "ext": "mp3",
+  "count": 206,
+  "ver": "11d7d055",
+  "prefix": "tr-b2-ep08"
+ },
+ "arVtt": "ep08.ar.vtt",
+ "arVttBytes": 20069,
+ "arVttSha256": "3dc7031282556e9a3759abaeddbd4a12e0f437a050b6a3fc4aeb732e5529c34e",
+ "arabicLatinLines": []
+}
