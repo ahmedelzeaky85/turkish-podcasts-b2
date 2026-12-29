@@ -1,0 +1,41 @@
+{
+ "id": "tr-b2-ep11",
+ "order": 11,
+ "level": "B2",
+ "language": "tr",
+ "titleEn": "Yıllık Görüşme",
+ "titleAr": "المقابلة السنوية",
+ "durationSeconds": 928.89,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22045137,
+   "sha256": "4e436a86968198bb43b9deb81ed3dbeb5229d309438b471f0f74ac2ef9124b9e"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15092280,
+   "sha256": "bffb299e0e49af8e6f47cab461281a1d815fc431ec9cb56afd00a7bbd087a361"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12035198,
+   "sha256": "8b789825cc975221de205e2f8327fcc2f9fca22b51d2fb218faf0f30797ab7c1"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 217,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b2/main/ep11/lines/",
+  "ext": "mp3",
+  "count": 217,
+  "ver": "92c0492b",
+  "prefix": "tr-b2-ep11"
+ },
+ "arVtt": "ep11.ar.vtt",
+ "arVttBytes": 20146,
+ "arVttSha256": "66a168a2a9c4ac283bd3846d9ab73489a8f88aaad31159012bb6a37f0cc4fbf5",
+ "arabicLatinLines": []
+}
