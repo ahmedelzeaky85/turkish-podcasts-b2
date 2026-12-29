@@ -1,0 +1,41 @@
+{
+ "id": "tr-b2-ep10",
+ "order": 10,
+ "level": "B2",
+ "language": "tr",
+ "titleEn": "Yeni Gelen",
+ "titleAr": "الوافد الجديد",
+ "durationSeconds": 870.81,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 20355844,
+   "sha256": "a897c6ff194ee7d9e452e83c7597cd21dd9e78244ffee9732e5cd111d69429f5"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14021597,
+   "sha256": "93e8d78d36d6d16372eeccc2534d31681616a629eb6907b53ea7f18601251ed4"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11256899,
+   "sha256": "08983c2148d31507b72f0d23681331c8cf1e1d2b54771c28f540ad8a1f0c1b3b"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 201,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b2/main/ep10/lines/",
+  "ext": "mp3",
+  "count": 201,
+  "ver": "4eec549d",
+  "prefix": "tr-b2-ep10"
+ },
+ "arVtt": "ep10.ar.vtt",
+ "arVttBytes": 18734,
+ "arVttSha256": "6133dabdcd6ee0bd320304bec1c22ce3800a301da92f3dae400ff560ab7d6a8d",
+ "arabicLatinLines": []
+}
