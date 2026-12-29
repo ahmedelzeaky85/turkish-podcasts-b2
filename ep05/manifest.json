@@ -1,0 +1,41 @@
+{
+ "id": "tr-b2-ep05",
+ "order": 5,
+ "level": "B2",
+ "language": "tr",
+ "titleEn": "Konuşma",
+ "titleAr": "الحديث",
+ "durationSeconds": 912.78,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21880963,
+   "sha256": "dc1477ec82dd2cbee9b2ea1cb495f6585753c791fb6f71c422429033d7e90995"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14940331,
+   "sha256": "da23412860300121aedc8f395f96157d4d85da1255ee5c00eac0fb11c884691a"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11901279,
+   "sha256": "ef4f95fa25570837ae0984354f291f179664fe6575ae30be037e51fbae397ef4"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 232,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b2/main/ep05/lines/",
+  "ext": "mp3",
+  "count": 232,
+  "ver": "1efe89ca",
+  "prefix": "tr-b2-ep05"
+ },
+ "arVtt": "ep05.ar.vtt",
+ "arVttBytes": 20911,
+ "arVttSha256": "3e6de142f1ee9e84cb3a5968096e5b541aa204ad6977cd1cdf2a317011fe41a8",
+ "arabicLatinLines": []
+}
