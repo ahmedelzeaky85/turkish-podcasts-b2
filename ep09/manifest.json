@@ -1,0 +1,41 @@
+{
+ "id": "tr-b2-ep09",
+ "order": 9,
+ "level": "B2",
+ "language": "tr",
+ "titleEn": "Kurs",
+ "titleAr": "الدورة",
+ "durationSeconds": 932.42,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21695903,
+   "sha256": "a71658e9ab6b2aab3139b4699264636a9bb4f9be33211ec39cf0d26bed75545e"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15029837,
+   "sha256": "16b3cfbd4518f2a59c62f428df376abfc7f73cc05f6185d1353d6d02a4ab093b"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12131080,
+   "sha256": "7515965b5bfc07f3ae358ce6c76bc801d9cead88e2c8d2a108159472f312ac7a"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 208,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b2/main/ep09/lines/",
+  "ext": "mp3",
+  "count": 208,
+  "ver": "02684385",
+  "prefix": "tr-b2-ep09"
+ },
+ "arVtt": "ep09.ar.vtt",
+ "arVttBytes": 20162,
+ "arVttSha256": "e52229dedc969aa4dbffae4f07e9ae0c95f2d941540aba260b612bd2c9ddbb24",
+ "arabicLatinLines": []
+}
