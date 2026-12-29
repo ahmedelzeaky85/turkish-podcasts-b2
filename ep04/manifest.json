@@ -1,0 +1,41 @@
+{
+ "id": "tr-b2-ep04",
+ "order": 4,
+ "level": "B2",
+ "language": "tr",
+ "titleEn": "Yeni Arkadaş",
+ "titleAr": "الزميلة",
+ "durationSeconds": 921.81,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22024405,
+   "sha256": "10af89fff812cb19078dc55deda6f9abf8ca08cb3235537dbf6965c34f85ce36"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15043199,
+   "sha256": "0caba7a7921486c20f6349465484a6438b1ea5fdb39df59971877b47dd6df239"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11976508,
+   "sha256": "b5f0ea2fb7d15435bd242412468fad4d0327defa91fa3b4e4a191e1654e1cf5f"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 233,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-b2/main/ep04/lines/",
+  "ext": "mp3",
+  "count": 233,
+  "ver": "fbbe2ca7",
+  "prefix": "tr-b2-ep04"
+ },
+ "arVtt": "ep04.ar.vtt",
+ "arVttBytes": 20659,
+ "arVttSha256": "6c34d120b934ac39a5a2345a882621d521667058bf34593f07cec63b901ab311",
+ "arabicLatinLines": []
+}
